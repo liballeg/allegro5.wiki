@@ -1,6 +1,4 @@
-# Bundling Allegro apps on OSX
-
-## Initial set up
+# Initial set up
 
 In this tutorial we will show you how to manually bundle your Allegro OSX app for distribution to other people.
 
@@ -52,7 +50,7 @@ gcc -o app app.c -lallegro -lallegro_image -lallegro_dialog -lallegro_main
 
 If you try distributing this app to other computers you will most likely discover that it will not work because it depends on Allegro dylibs that are only installed on your computer. Of course you could get people to use homebrew to install them, but we can do better. We will create an OSX bundle which will encompass your binary, its data and all the shared libraries it uses.
 
-## Fixing the working directory
+# Fixing the working directory
 
 The first step we need to do is adjust where your app will look for its data files (just `mysha.pcx` in this example). Unlike how we have things now, things will not be placed next to your executable in the bundle (see below for the bundle layout). The easiest way to fix this is to adjust the working directory so that things work as if they were however. Conveniently, Allegro provides a function query this path. Simply add this line after `al_init`:
 
