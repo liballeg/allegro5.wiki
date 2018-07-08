@@ -41,7 +41,7 @@ Grab Allegro via homebrew:
 brew install allegro
 ```
 
-And compile and run the program above. It should display Mysha for a few a few seconds.
+And compile and run the program above. It should display Mysha for a few seconds.
 
 ```bash
 gcc -o app app.c -lallegro -lallegro_image -lallegro_dialog -lallegro_main
