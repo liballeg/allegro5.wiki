@@ -1,0 +1,117 @@
+> Note to editors: the below is a WIP article whose goal is to get Allegro newbies up and running with minimal fuss. If we're migrating stuff here, I thought it'd be worth making the bare essentials easily accessible. I still think the full-blown articles for each installation method should be migrated here. -dthompson
+
+## Installing
+
+### Linux
+
+Allegro can be installed as a DEB or RPM package:
+
+#### Ubuntu 18.04+ (or derivatives thereof)
+
+```bash
+sudo apt install -y liballegro*5.2 liballegro*5-dev
+```
+
+#### Fedora
+
+```bash
+sudo dnf install -y allegro5*
+```
+
+### macOS
+
+Install with [Homebrew](https://brew.sh/):
+
+```bash
+brew install allegro
+```
+
+### Windows
+
+#### Visual Studio 2015+
+
+Install using [NuGet](https://www.nuget.org/) in PowerShell:
+
+```ps1
+Install-Package Allegro
+```
+
+#### MinGW
+
+* Download one of the MinGW releases from the [GitHub release list](https://github.com/liballeg/allegro5/releases).
+* Extract the relevant directories into your MinGW install's include & library paths.
+
+### Android
+
+Setting up Allegro on Android is a bit trickier. See the [Maven repository](https://github.com/liballeg/android).
+
+### None of the above
+
+If you're running another OS or want to do something that's not possible with the provided binary packages (eg. static linking often isn't trivial with them), you'll need to compile Allegro from source.
+
+**TODO:** link to the another article, once more stuff is migrated.
+
+## Hello World
+
+Now you've installed Allegro, you can check that it compiles a simple program. Create a `hello.c`:
+
+```c
+#include <allegro5/allegro5.h>
+#include <allegro5/allegro_font.h>
+
+int main()
+{
+    al_init();
+    al_install_keyboard();
+
+    ALLEGRO_TIMER* timer = al_create_timer(1.0 / 30.0);
+    ALLEGRO_EVENT_QUEUE* queue = al_create_event_queue();
+    ALLEGRO_DISPLAY* disp = al_create_display(640, 480);
+    ALLEGRO_FONT* font = al_create_builtin_font();
+
+    al_register_event_source(queue, al_get_keyboard_event_source());
+    al_register_event_source(queue, al_get_timer_event_source(timer));
+
+    bool redraw = true;
+    ALLEGRO_EVENT event;
+
+    while(1)
+    {
+        al_wait_for_event(queue, &event);
+
+        if(event.type == ALLEGRO_EVENT_TIMER)
+            redraw = true;
+        else if(event.type == ALLEGRO_EVENT_KEY_DOWN)
+            break;
+
+        if(redraw && al_is_event_queue_empty(queue))
+        {
+            al_clear_to_color(al_map_rgb(0, 0, 0));
+            al_draw_text(font, al_map_rgb(255, 255, 255), 0, 0, 0, "Hello world!"); 
+            al_flip_display();
+
+            redraw = false;
+        }
+    }
+
+    al_destroy_display(disp);
+    al_destroy_timer(timer);
+    al_destroy_queue(queue);
+
+    return 0;
+}
+```
+
+## Compiling
+
+### Linux / macOS / Windows (MinGW)
+
+With GCC:
+
+```bash
+gcc hello .c -o hello $(pkg-config allegro-5 allegro_font-5 --libs --cflags)
+```
+
+### Windows (Visual Studio)
+
+TODO: [Adapt from this.](https://wiki.allegro.cc/index.php?title=Windows,_Visual_Studio_2015_and_Nuget_Allegro_5)
