@@ -102,16 +102,17 @@ int main()
 }
 ```
 
-## Compiling
+### Compiling and running it
 
-### Linux / macOS / Windows (MinGW)
+#### Linux / macOS / Windows (MinGW)
 
 With GCC:
 
 ```bash
 gcc hello .c -o hello $(pkg-config allegro-5 allegro_font-5 --libs --cflags)
+./hello
 ```
 
-### Windows (Visual Studio)
+#### Windows (Visual Studio)
 
 TODO: [Adapt from this.](https://wiki.allegro.cc/index.php?title=Windows,_Visual_Studio_2015_and_Nuget_Allegro_5)
