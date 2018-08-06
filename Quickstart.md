@@ -47,7 +47,7 @@ Setting up Allegro on Android is a bit trickier. See the [Maven repository](http
 
 ### None of the above
 
-If you're running another OS or want to do something that's not possible with the provided binary packages (eg. static linking often isn't trivial with them), you'll need to compile Allegro from source.
+If you're running another OS or want to do something that's not possible with the provided binary packages (eg. static linking often isn't trivial with them), you'll need to build Allegro from source.
 
 **TODO:** link to the another article, once more stuff is migrated.
 
