@@ -102,6 +102,8 @@ int main()
 }
 ```
 
+This should display a black window with "Hello world!" shown in white in the top-left corner.
+
 ### Compiling and running it
 
 #### Linux / macOS / Windows (MinGW)
