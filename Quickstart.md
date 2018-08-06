@@ -1,4 +1,4 @@
-> Note to editors: the below is a WIP article whose goal is to get Allegro newbies up and running with minimal fuss. If we're migrating stuff here, I thought it'd be worth making the bare essentials easily accessible. I still think the full-blown articles for each installation method should be migrated here. -dthompson
+> Note to editors: the below is a WIP article whose goal is to get Allegro newbies up and running with minimal fuss. If we're migrating stuff here, I thought it'd be worth making the bare essentials easily accessible. I still think the full-blown articles for each installation method should be migrated here too. -dthompson
 
 ## Installing
 
