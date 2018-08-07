@@ -16,13 +16,13 @@ Choose your weapon:
 #### Ubuntu 18.04+ (or derivatives thereof)
 
 ```bash
-sudo apt install -y liballegro*5.2 liballegro*5-dev
+sudo apt install liballegro*5.2 liballegro*5-dev
 ```
 
 #### Fedora
 
 ```bash
-sudo dnf install -y allegro5*
+sudo dnf install allegro5*
 ```
 
 #### Others
