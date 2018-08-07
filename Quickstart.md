@@ -64,8 +64,7 @@ Install-Package Allegro
 
 <details>
 <summary>Mobile (Android / iOS)</summary>
-
-Using Allegro for mobile apps is a bit trickier. We recommend building a desktop program first.
+<br>Using Allegro for mobile apps is a bit trickier. We recommend building a desktop program first.
 
 #### Android
 
