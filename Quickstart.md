@@ -152,3 +152,16 @@ gcc hello .c -o hello $(pkg-config allegro-5 allegro_font-5 --libs --cflags)
 #### Windows (Visual Studio)
 
 TODO: [Adapt from this.](https://wiki.allegro.cc/index.php?title=Windows,_Visual_Studio_2015_and_Nuget_Allegro_5)
+
+### What next?
+
+Congratulations - you've got a working program! (hopefully.)
+
+If you want to learn more about Allegro, have a look at [the tutorials](#TODO) or dive straight into [the reference manual](https://liballeg.org/a5docs/trunk/).
+
+#### Getting help
+
+* [Frequently Asked Questions (FAQ)](#TODO)
+* [Allegro 5 on StackOverflow](https://stackoverflow.com/questions/tagged/allegro5) - Q&A.
+* [Search](https://www.allegro.cc/forums/search/) the [Allegro.cc forums](https://www.allegro.cc/forums/).
+* Check the [GitHub issues](https://github.com/liballeg/allegro5/issues).
