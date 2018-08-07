@@ -162,6 +162,6 @@ If you want to learn more about Allegro, have a look at [the tutorials](#TODO) o
 #### Getting help
 
 * [Frequently Asked Questions (FAQ)](#TODO)
-* [Allegro 5 on StackOverflow](https://stackoverflow.com/questions/tagged/allegro5) - Q&A.
-* [Search](https://www.allegro.cc/forums/search/) the [Allegro.cc forums](https://www.allegro.cc/forums/).
-* Check the [GitHub issues](https://github.com/liballeg/allegro5/issues).
+* [Allegro 5 on StackOverflow](https://stackoverflow.com/questions/tagged/allegro5) (Q&A)
+* [Search](https://www.allegro.cc/forums/search/) the [Allegro.cc forums](https://www.allegro.cc/forums/)
+* [GitHub issues](https://github.com/liballeg/allegro5/issues) - useful to check for outstanding bugs
