@@ -72,6 +72,17 @@ Setting up Allegro on Android is a bit trickier. See the [Maven repository](http
 </details>
 
 <details>
+<summary>iOS</summary>
+
+#### Install from source using XCode
+
+Setting up Allegro for iOS is a bit trickier. See the [iOS README](https://github.com/liballeg/allegro5/blob/master/README_iphone.txt).
+
+**TODO:** [Adapt from this.](https://wiki.allegro.cc/index.php?title=IOS_and_Allegro_5)
+
+</details>
+
+<details>
 <summary>Something else</summary>
 
 #### Install from source
