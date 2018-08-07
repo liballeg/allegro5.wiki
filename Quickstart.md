@@ -2,7 +2,7 @@
 
 Read on to get up-and-running with Allegro quickly.
 
-It's assumed that you already have some knowledge of C or C++, and have compiler installed - if not, see [Learning C and C++](#TODO).
+It's assumed that you already have some knowledge of C or C++, and have a compiler installed - if not, see [Learning C and C++](#TODO).
 
 ## Installation
 
