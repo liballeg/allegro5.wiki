@@ -29,7 +29,7 @@ sudo dnf install allegro5*
 
 Binary packages may be available for your distro; feel free to add them here if so.
 
-Otherwise, select "None of the above".
+Otherwise, select "Something else" below.
 
 </details>
 
