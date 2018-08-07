@@ -1,10 +1,15 @@
 > Note to editors: the below is a WIP article whose goal is to get Allegro newbies up and running with minimal fuss. If we're migrating stuff here, I thought it'd be worth making the bare essentials easily accessible. I still think the full-blown articles for each installation method should be migrated here too. -dthompson
 
-## Installing
+Read on to get up-and-running with Allegro quickly.
 
-### Linux
+It's assumed that you already have some knowledge of C or C++, and have compiler installed - if not, see [Learning C and C++](#TODO).
 
-Allegro can be installed as a DEB or RPM package:
+## Installation
+
+Installing Allegro as a binary package is the easiest method for most operating systems. Choose your weapon:
+
+<details>
+<summary>Linux</summary>
 
 #### Ubuntu 18.04+ (or derivatives thereof)
 
@@ -18,15 +23,25 @@ sudo apt install -y liballegro*5.2 liballegro*5-dev
 sudo dnf install -y allegro5*
 ```
 
-### macOS
+#### Others
 
-Install with [Homebrew](https://brew.sh/):
+Binary packages may be available for your distro; feel free to add them here if so. Otherwise, [see below](#none-of-the-above).
+
+</details>
+
+<details>
+<summary>macOS</summary>
+
+#### Install with [Homebrew](https://brew.sh/)
 
 ```bash
 brew install allegro
 ```
 
-### Windows
+</details>
+
+<details>
+<summary>Windows</summary>
 
 #### Visual Studio 2015+
 
@@ -38,22 +53,39 @@ Install-Package Allegro
 
 #### MinGW
 
-* Download one of the MinGW releases from the [GitHub release list](https://github.com/liballeg/allegro5/releases).
+* Download one of the dynamically-linked MinGW releases from the [GitHub release list](https://github.com/liballeg/allegro5/releases).
 * Extract the relevant directories into your MinGW install's include & library paths.
 
-### Android
+**Note:** MinGW is one of the few binary distributions of Allegro offered with static linking. We'll be compiling a program below that assumes you're using the dynamically-linked libraries, however.
+
+</details>
+
+<details>
+<summary>Android</summary>
+
+#### Install with Maven
 
 Setting up Allegro on Android is a bit trickier. See the [Maven repository](https://github.com/liballeg/android).
 
-### None of the above
+</details>
 
-If you're running another OS or want to do something that's not possible with the provided binary packages (eg. static linking often isn't trivial with them), you'll need to build Allegro from source.
+<details>
+<summary>Something else</summary>
 
-**TODO:** link to the another article, once more stuff is migrated.
+#### Install from source
+
+If you're running another OS or want to do something that's not possible with the provided binary packages (eg. static linking often isn't trivial with them), you'll need to [build Allegro from source](#TODO).
+
+</details>
 
 ## Hello World
 
-Now you've installed Allegro, you can check that it compiles a simple program. Create a `hello.c`:
+Now you've installed Allegro, you can check that it compiles into a simple program. This should just display a black window with "Hello world!" shown in white in the top-left corner.
+
+Create `hello.c` with the below code:
+
+<details>
+<summary>View source</summary>
 
 ```c
 #include <allegro5/allegro5.h>
@@ -102,7 +134,7 @@ int main()
 }
 ```
 
-This should display a black window with "Hello world!" shown in white in the top-left corner.
+</details>
 
 ### Compiling and running it
 
