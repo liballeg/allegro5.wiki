@@ -63,20 +63,17 @@ Install-Package Allegro
 </details>
 
 <details>
-<summary>Android</summary>
+<summary>Mobile (Android / iOS)</summary>
 
-#### Install with Maven
+Using Allegro for mobile apps is a bit trickier. We recommend building a desktop program first.
 
-Setting up Allegro on Android is a bit trickier. See the [Maven repository](https://github.com/liballeg/android).
+#### Android
 
-</details>
+See the [Maven repository](https://github.com/liballeg/android).
 
-<details>
-<summary>iOS</summary>
+#### iOS
 
-#### Install from source using XCode
-
-Setting up Allegro for iOS is a bit trickier. See the [iOS README](https://github.com/liballeg/allegro5/blob/master/README_iphone.txt).
+See the [iOS README](https://github.com/liballeg/allegro5/blob/master/README_iphone.txt).
 
 **TODO:** [Adapt from this.](https://wiki.allegro.cc/index.php?title=IOS_and_Allegro_5)
 
