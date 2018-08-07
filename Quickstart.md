@@ -6,7 +6,9 @@ It's assumed that you already have some knowledge of C or C++, and have a compil
 
 ## Installation
 
-Installing Allegro as a binary package is the easiest method for most operating systems. Choose your weapon:
+Installing Allegro as a binary package is the easiest method for most operating systems.
+
+Choose your weapon:
 
 <details>
 <summary>Linux</summary>
