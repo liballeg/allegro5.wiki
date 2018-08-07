@@ -155,7 +155,7 @@ gcc hello .c -o hello $(pkg-config allegro-5 allegro_font-5 --libs --cflags)
 
 TODO: [Adapt from this.](https://wiki.allegro.cc/index.php?title=Windows,_Visual_Studio_2015_and_Nuget_Allegro_5)
 
-### What next?
+## What next?
 
 Congratulations - you've got a working program! (hopefully.)
 
