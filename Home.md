@@ -15,8 +15,8 @@
 
 We welcome contributions to Allegro from anyone.
 
-* See the current [issues](https://github.com/liballeg/allegro5/issues) and [pull requests](https://github.com/liballeg/allegro5/pulls).
 * If you'd like to report a bug or suggest a feature, [open an issue](https://github.com/liballeg/allegro5/issues/new).
   * Even better, [fork the repository](https://github.com/liballeg/allegro5/fork) and [submit a pull request](https://github.com/liballeg/allegro5/compare).
+  * Check first that nobody's submitted the same [issue](https://github.com/liballeg/allegro5/issues) or [pull request](https://github.com/liballeg/allegro5/pulls).
 * [Official list of contributors](https://github.com/liballeg/allegro5/blob/master/CONTRIBUTORS.txt)
 * [Most active contributors](https://github.com/liballeg/allegro5/graphs/contributors)
