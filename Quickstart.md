@@ -80,7 +80,9 @@ If you're running another OS or want to do something that's not possible with th
 
 ## Hello World
 
-Once you've installed Allegro, you can check that it compiles into a simple program. This should just display a black window with "Hello world!" shown in white in the top-left corner.
+Once you've installed Allegro, you can check that it compiles into a simple program.
+
+This should just display a black window with "Hello world!" shown in white in the top-left corner. Press any key to exit.
 
 Create `hello.c` with the below code:
 
