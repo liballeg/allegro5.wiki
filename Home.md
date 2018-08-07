@@ -9,3 +9,14 @@
 ## Tutorials
 
 * [Creating OSX bundles](wiki/Creating-OSX-bundles)
+* [Porting Allegro 4 to 5](wiki/Porting-Allegro-4-to-5)
+
+## Developing Allegro
+
+We welcome contributions to Allegro from anyone.
+
+* See the current [issues](https://github.com/liballeg/allegro5/issues) and [pull requests](https://github.com/liballeg/allegro5/pulls).
+* If you'd like to report a bug or suggest a feature, [open an issue](https://github.com/liballeg/allegro5/issues/new).
+  * Even better, [fork the repository](https://github.com/liballeg/allegro5/fork) and [submit a pull request](https://github.com/liballeg/allegro5/compare).
+* [Official list of contributors](https://github.com/liballeg/allegro5/blob/master/CONTRIBUTORS.txt)
+* [Most active contributors](https://github.com/liballeg/allegro5/graphs/contributors)
