@@ -1,6 +1,7 @@
-> **Incomplete**
->
-> This article is incomplete and needs some revision or has some pending TODOs. Please help Allegro by editing and finishing it. When the article becomes complete, you may remove this block.
+<blockquote>
+<b>Incomplete:</b>
+This article is incomplete and needs some revision or has some pending TODOs. Please help by editing and finishing it. When the article becomes complete, you may remove this block.
+</blockquote>
 
 = a4_aux.c =
 
