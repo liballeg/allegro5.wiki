@@ -84,7 +84,9 @@ If you're running another OS or want to do something that's not possible with th
 
 Once you've installed Allegro, you can check that it compiles into a simple program.
 
-This should just display a black window with "Hello world!" shown in white in the top-left corner. Press any key to exit.
+![Screenshot of a black window with "Hello world!" shown in white in the top-left corner](https://dougthompson.co.uk/img/helloworld.png)
+
+The program will just display the above window and exit when any key is pressed.
 
 Create `hello.c` with the below code:
 
