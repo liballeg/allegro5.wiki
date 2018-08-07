@@ -8,6 +8,7 @@
 
 ## Tutorials
 
+* **TODO:** Learn C and C++, collision detection, ...
 * [Creating OSX bundles](wiki/Creating-OSX-bundles)
 * [Porting Allegro 4 to 5](wiki/Porting-Allegro-4-to-5)
 
