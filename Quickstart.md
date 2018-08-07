@@ -27,7 +27,9 @@ sudo dnf install allegro5*
 
 #### Others
 
-Binary packages may be available for your distro; feel free to add them here if so. Otherwise, [see below](#none-of-the-above).
+Binary packages may be available for your distro; feel free to add them here if so.
+
+Otherwise, select "None of the above".
 
 </details>
 
