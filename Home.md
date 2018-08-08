@@ -4,24 +4,24 @@
 
 > This wiki is a work-in-progress. It has been suggested that we port the articles from the [Allegro.cc wiki](https://wiki.allegro.cc). See the [forum discussion](https://www.allegro.cc/forums/thread/617524/1038778#target).
 
-[Read the Quickstart](wiki/Quickstart) to learn how to install Allegro and create a simple program.
+[[Read the Quickstart|Quickstart]] to learn how to install Allegro and create a simple program.
 
 ## Tutorials
 
 * **TODO:** Vivace, collision detection, ...
-* [Learn C and C++](wiki/Learning-C)
-* [Creating macOS bundles](wiki/Creating-macOS-bundles)
-* [Porting Allegro 4 to 5](wiki/Porting-Allegro-4-to-5)
+* [[Learn C and C++|Learning C]]
+* [[Creating macOS bundles]]
+* [[Porting Allegro 4 to 5]]
 
 ## Documentation
 
 * **[Reference manual](https://liballeg.org/a5docs/trunk/)**
-* [Installation in-depth](wiki/Installation-in-depth)
+* [[Installation in-depth]]
 * **TODO:** portability, ...
 
 ## Getting help
 
-* [Frequently Asked Questions](#TODO) (FAQ)
+* [[Frequently Asked Questions]] (FAQ)
 * [Allegro on StackOverflow](https://stackoverflow.com/questions/tagged/allegro+or+allegro5) (Q&A)
 * [Search](https://www.allegro.cc/forums/search/) the [Allegro.cc forums](https://www.allegro.cc/forums/)
 
