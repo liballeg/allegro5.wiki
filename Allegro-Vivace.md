@@ -1,3 +1,13 @@
+### Contents
+
+1. [Introduction](#introduction)
+1. [Basic game structure](#basic-game-structure)
+1. [Graphics](#graphics)
+1. [Input](#input)
+1. [Sound](#sound)
+1. [Gameplay](#gameplay)
+1. [What next?](#what-next)
+
 ## Introduction
 
 This is a tutorial aimed at helping people learn how to write games in C/C++ for various platforms (e.g. Windows, macOS, Linux and others), using the Allegro 5 game programming library.
