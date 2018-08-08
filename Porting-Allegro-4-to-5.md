@@ -106,7 +106,7 @@ Some rules to convert drawing primitives would be, in short:
 * filled rectangle: `rectfill(b, x1, y1, x2, y2, c)` will be `al_draw_filled_rectangle(x1, y1, x2 + 1.f, y2 + 1.f, c)`
 * outlined rectangle with width 1: `rect(b, x1, y1, x2, y2, c)` will be `al_draw_rectangle(x1 + 0.5f, y1 + 0.5f, x2 + 0.5f, y2 + 0.5, c, 1.f)`
 * horizontal line with width 1: `line(b, x1, y1, x2, y2, c)` will be `al_draw_line(x1, y1 + 0.5f, x2, y2 + 0.5f, c, 1.f)`
-* vertical line with width 1: `line(b, x1, y1, x2, y2, c)</source > will be <source lang="c">al_draw_line(x1 + 0.5f, y1, x2 + 0.5f, y2, c, 1.f)`
+* vertical line with width 1: `line(b, x1, y1, x2, y2, c)` will be `al_draw_line(x1 + 0.5f, y1, x2 + 0.5f, y2, c, 1.f)`
 
 For all other lines (not horizontal/vertical) there usually no 1:1 way to draw them as it depends on the specific implementation of the line drawer used in A4. Using the special width of 0 may be close but likely have a few missing or extra pixels on some GPUs (as in A5 all drawing is done by the GPU).
 
