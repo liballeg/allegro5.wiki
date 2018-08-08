@@ -4,6 +4,8 @@
 
 > This wiki is a work-in-progress. It has been suggested that we port the articles from the [Allegro.cc wiki](https://wiki.allegro.cc). See the [forum discussion](https://www.allegro.cc/forums/thread/617524/1038778#target). Remove this block once this wiki is substantial.
 
+Allegro is a cross-platform games programming library written in C.
+
 [[Read the Quickstart|Quickstart]] to learn how to install Allegro and create a simple program.
 
 ## Tutorials
