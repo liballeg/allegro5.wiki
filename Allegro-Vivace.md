@@ -213,6 +213,19 @@ Here, `al_clear_to_color` clears the screen to black, `al_draw_text` draws `Hell
 
 Also worth mentioning is `al_map_rgb`. The three values passed to it are, trivially, `red, green, blue` on a scale of 0 to 255 (ie. 8 bits per color). Try changing the background to something other than black.
 
+### Shutdown
+
+```c
+al_destroy_font(font);
+al_destroy_display(disp);
+al_destroy_timer(timer);
+al_destroy_event_queue(queue);
+
+return 0;
+```
+
+Once the user has pressed a key or closed a window, all that's left to do is clean up the resources we created during the initialization. Nothing more to say here. `return 0;`
+
 ---
 
 We've covered quite a lot with the "hello world" example, but there are already some things that'll need changing if we're going to go far beyond a simple hello.
