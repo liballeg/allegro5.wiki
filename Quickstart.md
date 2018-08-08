@@ -170,7 +170,9 @@ TODO: [Adapt from this.](https://wiki.allegro.cc/index.php?title=Windows,_Visual
 
 Congratulations - you've got a working program! (hopefully.)
 
-If you want to learn more about Allegro, have a look at [the tutorials](#TODO) or dive straight into [the reference manual](https://liballeg.org/a5docs/trunk/).
+Next, read [Allegro Vivace](wiki/Allegro-Vivace) for a proper tutorial.
+
+Or, dive straight into [the reference manual](https://liballeg.org/a5docs/trunk/).
 
 #### Getting help
 
