@@ -12,6 +12,7 @@
 * [[Learn C and C++|Learning C]]
 * [[Collision detection]]
 * [[Using premultiplied alpha]]
+* [[Resolution independence]]
 * [[Creating macOS bundles]]
 * [[Porting Allegro 4 to 5]]
 * ...
