@@ -58,7 +58,7 @@ int main()
 </details>
 <br>
 
-There's already quite a lot going on here, so let's explain it. Copy the above code into your text editor or IDE and view it in parallel to this page if you can; this'll help you keep track.
+There's already quite a lot going on here, so let's explain it. Copy the above code into your text editor or IDE and view it in parallel to this page if you can; this'll help you keep track and try out your own modifications.
 
 ### Header files
 
@@ -100,7 +100,9 @@ We need a timer and a queue to ensure the game runs at a consistent speed; we'll
 ALLEGRO_DISPLAY* disp = al_create_display(320, 200);
 ```
 
-This tells Allegro to create a 320x200 pixel window. If you're on a newer Mac with a retina display, this may be small! Fret not - we'll remedy this later on.
+This tells Allegro to create a 320x200 pixel window. Try doubling the numbers, then recompile and note the change in size.
+
+If you're on a newer Mac with a retina display, the window - and the "hello world" text - may be very small! Fret not, we'll remedy this later on.
 
 ```c
 ALLEGRO_FONT* font = al_create_builtin_font();
@@ -181,7 +183,7 @@ If the program hasn't rendered a frame since its "advance-one-frame" logic last 
 
 Here, `al_clear_to_color` clears the screen to black, `al_draw_text` draws `Hello world!` in white to the top-left corner of the window, and finally `al_flip_display` commits the result. We then reset the `redraw` flag until it's time to draw the next frame.
 
-Also worth mentioning is `al_map_rgb`. The three values passed to it are, trivially, `red, green, blue` on a scale of 0 to 255 (ie. 8 bits per color). Try changing the background to something other than black.
+Also worth mentioning is `al_map_rgb`. The three values passed to it are, trivially, `red, green, blue` on a scale of 0 to 255 (ie. 8 bits per color). Try changing both the background and text colors to something other than black.
 
 ### Shutdown
 
