@@ -192,7 +192,7 @@ We're already up to a beefy 90 lines of code, so let's dive into how it works...
 
 ### Initialization
 
-The first portion of the code sets up the bits of Allegro that are necessary to display the window, show the "hello world" text, and then quit when the user presses a key.
+The first portion of the code sets up the bits of Allegro that are necessary to display the window, show the "hello world" text, and then quit when the user presses a key. We'll go over each block in turn.
 
 ```c
 if(!al_init())
@@ -202,7 +202,7 @@ if(!al_init())
 }
 ```
 
-> TODO
+Allegro has to set up some bare essentials before you use any of its functions - [with some exceptions](https://liballeg.org/a5docs/trunk/native_dialog.html#al_show_native_message_box). `al_init()` does this; if it returns `false` (which is rare) there's been some internal problem.
 
 
 ## Graphics
