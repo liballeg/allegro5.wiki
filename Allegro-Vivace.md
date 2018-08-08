@@ -30,4 +30,4 @@ This tutorial is based on an ancient (but brilliant) tutorial of the same name, 
 
 The conductor is now raising his baton, so we'll get started.
 
-[[Basic game structure ▶|Allegro Vivace: Basic game structure]]
+Next: [[Basic game structure ▶|Allegro Vivace: Basic game structure]]
