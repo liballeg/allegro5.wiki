@@ -14,9 +14,16 @@
 
 This is a tutorial aimed at helping people learn how to write games in C/C++ for various platforms (e.g. Windows, macOS, Linux and others), using the Allegro 5 game programming library.
 
-It is based on an ancient (but brilliant) tutorial written by George Foot, which is [still available to read](http://www.glost.eclipse.co.uk/gfoot/vivace/vivace.html) should you fancy seeing how Allegro used to look.
-
 Its goal is to introduce the reader to the Allegro 5 game programming library and basic game programming concepts that are of importance.
+
+<details>
+<summary>Why "vivace"?</summary>
+<br>
+
+This tutorial is based on an ancient (but brilliant) tutorial of the same name, written by George Foot, which is [still available to read](http://www.glost.eclipse.co.uk/gfoot/vivace/vivace.html) should you fancy seeing how Allegro used to look.
+
+*Allegro*, as you may know, is also a musical tempo marking - meaning *fast, quick, lively*. *Vivace* is the tempo marking just above *allegro*, and *allegro vivace* is even faster. You might see where we're going with this...
+</details>
 
 ### Target audience
 
@@ -37,8 +44,6 @@ A big issue in writing games is inspiration -- if you can't think of something t
 If your ideas are too complicated, the above point applies again -- the more games you write, the better you are at writing them and the more games you are able to write. In almost all situations for beginners, the key point is to start simple and get a working game early on, then build up from there. This technique does have its disadvantages but for now it should be fine.
 
 Last of all, games are supposed to be fun; that's their purpose. You cannot write a fun game if you're not enjoying writing it. Good luck!
-
-> **TODO:** etymology.
 
 ## *snip*
 
