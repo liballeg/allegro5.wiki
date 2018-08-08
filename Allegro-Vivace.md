@@ -28,6 +28,6 @@ This tutorial is based on an ancient (but brilliant) tutorial of the same name, 
 </details>
 <br>
 
-The conductor is now raising his baton, so we'll get started.
+The conductor is now raising his baton, so you should probably click the below link.
 
 [[Basic game structure ▶|Allegro Vivace: Basic game structure]]
