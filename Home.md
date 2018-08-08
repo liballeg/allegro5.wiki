@@ -28,6 +28,7 @@
 * [[Frequently Asked Questions]] (FAQ)
 * [Allegro on StackOverflow](https://stackoverflow.com/questions/tagged/allegro+or+allegro5) (Q&A)
 * [Search](https://www.allegro.cc/forums/search/) the [Allegro.cc forums](https://www.allegro.cc/forums/)
+* [[IRC channels]]
 
 ## Developing Allegro
 
