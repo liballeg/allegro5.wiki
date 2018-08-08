@@ -204,11 +204,11 @@ al_destroy_event_queue(queue);
 return 0;
 ```
 
-Once the user has pressed a key or closed a window, all that's left to do is clean up the resources we created during the initialization. Nothing more to say here. `return 0;`
+Once the user has pressed a key or hit the × button on the window, all that's left to do is clean up the resources we created during the initialization. Nothing more to see here. `return 0;`
 
 ---
 
-We've covered quite a lot with the "hello world" example, but there are already some things that'll need changing if we're going to go far beyond a simple hello.
+We've covered quite a lot with the "hello world" example, but there are already some things that'll need changing if we want to go beyond a simple greeting.
 
 Perhaps most importantly, we aren't performing any checks in our initialization - which means the program could crash without explanation in the case of a minor error!
 
@@ -312,7 +312,9 @@ int main()
 </details>
 <br>
 
-We're already up to a beefy 90 lines of code! The eagle-eyed among you may have noticed that we've also introduced a niftier `switch` statement to deal with events, and introduced a `done` variable. (bonus points: why do we now need this variable?)
+We're already up to a beefy 90 lines of code! The eagle-eyed among you may have noticed that we've also introduced a niftier `switch` statement to deal with events, and introduced a `done` variable.
+
+*Bonus points: why do we now need that variable?*
 
 I do hope you're still with us. Read on.
 
