@@ -145,7 +145,9 @@ The loop begins here. You'll notice that we [started the timer](https://liballeg
 al_wait_for_event(queue, &event);
 ```
 
-At this point, the program's process will effectively go to sleep until something relevant happens. You'll recall that we called `al_register_event_source` above; this was to ensure that when the user presses a key or that it's time to advance a frame, `al_wait_for_event` will finally return, and `event` will contain useful information on what just happened.
+At this point, your program's running process will [block](https://en.wikipedia.org/wiki/Process_state#Blocked) until something relevant happens.
+
+You'll recall that we used [`al_register_event_source()`](https://liballeg.org/a5docs/trunk/events.html#al_register_event_source) above; this was to ensure that when the user presses a key or that it's time to advance a frame, [`al_wait_for_event()`](https://liballeg.org/a5docs/trunk/events.html#al_wait_for_event) will stop blocking and return. The `event` variable will then contain useful information on what just happened.
 
 ```c
 if(event.type == ALLEGRO_EVENT_TIMER)
