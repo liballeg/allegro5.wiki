@@ -67,9 +67,9 @@ There's already quite a lot going on here, so let's explain it. Copy the above c
 #include <allegro5/allegro_font.h>
 ```
 
-Allegro consists of a core library and several add-ons. Most games utilizing Allegro will make use of several of the add-ons.
+Allegro consists of a [core library and several add-ons](https://liballeg.org/a5docs/trunk/getting_started.html#structure-of-the-library-and-its-addons). Most games written with Allegro make use of several of the add-ons.
 
-Allegro's core doesn't include the facility to render text, so for our "hello world" program, we'll need the font add-on included.
+Allegro's core doesn't include the facility to render text, so for our "hello world" program, we include the [font add-on](https://liballeg.org/a5docs/trunk/font.html).
 
 ### Initialization
 
@@ -79,28 +79,28 @@ The first portion of the code sets up the bits of Allegro that are necessary to 
 al_init();
 ```
 
-Allegro has to set up some bare essentials before you use any of its functions - [with some exceptions](https://liballeg.org/a5docs/trunk/native_dialog.html#al_show_native_message_box). `al_init()` does this.
+Allegro has to set up some bare essentials before you use any of its functions - [with some exceptions](https://liballeg.org/a5docs/trunk/native_dialog.html#al_show_native_message_box). [`al_init()`](https://liballeg.org/a5docs/trunk/system.html#al_init) does this.
 
 ```c
 al_install_keyboard();
 ```
 
-Believe it or not, accepting keyboard input to your program isn't mandatory! This sets that up.
+Believe it or not, accepting keyboard input to your program isn't mandatory! [`al_install_keyboard()`](https://liballeg.org/a5docs/trunk/keyboard.html#al_install_keyboard) enables keyboard input.
 
 ```c
 ALLEGRO_TIMER* timer = al_create_timer(1.0 / 30.0);
 ALLEGRO_EVENT_QUEUE* queue = al_create_event_queue();
 ```
 
-We need a timer and a queue to ensure the game runs at a consistent speed; we'll come back to this later on.
+We need a [timer](https://liballeg.org/a5docs/trunk/timer.html#al_create_timer) and an [event queue](https://liballeg.org/a5docs/trunk/events.html#al_create_event_queue) to ensure the game runs at a consistent speed; we'll come back to this later on.
 
-*For bonus points, guess what `1.0 / 30.0` is referring to...*
+*For bonus points, figure out what `1.0 / 30.0` is referring to...*
 
 ```c
 ALLEGRO_DISPLAY* disp = al_create_display(320, 200);
 ```
 
-This tells Allegro to create a 320x200 pixel window. Try doubling the numbers, then recompile and note the change in size.
+[`al_create_display()`](https://liballeg.org/a5docs/trunk/display.html#al_create_display) tells Allegro to create a 320x200 pixel window. Try doubling the numbers, then recompile and note the change in size.
 
 If you're on a newer Mac with a retina display, the window - and the "hello world" text - may be very small! Fret not, we'll remedy this later on.
 
@@ -108,14 +108,14 @@ If you're on a newer Mac with a retina display, the window - and the "hello worl
 ALLEGRO_FONT* font = al_create_builtin_font();
 ```
 
-Allegro can read in various font formats (including TTF) - but for simplicity's sake, we've used the built-in pixel font that comes with it.
+Allegro can read in various font formats [(including TTF)](https://liballeg.org/a5docs/trunk/font.html#ttf-fonts) - but for simplicity's sake, we've used the [built-in pixel font](https://liballeg.org/a5docs/trunk/font.html#al_create_builtin_font) that comes with it.
 
 ```c
 al_register_event_source(queue, al_get_keyboard_event_source());
 al_register_event_source(queue, al_get_timer_event_source(timer));
 ```
 
-We'll get on to Allegro's events system shortly. These lines effectively say that we're interested in reacting to keyboard events in addition to the timer we set up earlier.
+We'll get on to Allegro's events system shortly. Our calls to [`al_register_event_source()`](https://liballeg.org/a5docs/trunk/events.html#al_register_event_source) effectively say that we're interested in reacting to keyboard events in addition to the timer we set up earlier.
 
 ### The main loop
 
@@ -139,7 +139,7 @@ while(1)
     // ...
 ```
 
-The loop begins here. You'll notice that we started the timer just before the loop began.
+The loop begins here. You'll notice that we [started the timer](https://liballeg.org/a5docs/trunk/timer.html#al_start_timer) just before the loop began.
 
 ```c
 al_wait_for_event(queue, &event);
