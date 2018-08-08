@@ -1,4 +1,4 @@
-[[◀ Introduction|Allegro Vivace]] | [[Allegro Vivace]] | [[Graphics ▶|Allegro Vivace - Graphics]]
+[[◀ Introduction|Allegro Vivace]]
 
 We'll begin by reminding ourselves of the "Hello World" program from the Quickstart:
 
@@ -301,3 +301,5 @@ int main()
 <br>
 
 We're already up to a beefy 90 lines of code! I do hope you're still with us. Read on.
+
+[[Graphics ▶|Allegro Vivace: Graphics]]
