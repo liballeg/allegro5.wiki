@@ -85,12 +85,12 @@ See the [iOS README](https://github.com/liballeg/allegro5/blob/master/README_iph
 
 #### Install from source
 
-If you're running another OS or want to do something that's not possible with the provided binary packages (eg. static linking often isn't trivial with them), you'll need to [build Allegro from source](#TODO).
+If you're running another OS or want to do something that's not possible with the provided binary packages (eg. static linking often isn't trivial with them), you'll need to [[build Allegro from source|Installation in depth#Installing_from_source]].
 
 </details>
 <br>
 
-If you're having problems installing, refer to the [in-depth instructions](Installation-in-depth).
+If you're having problems installing, refer to the [[in-depth instructions|Installation in depth]].
 
 ## Hello World
 
