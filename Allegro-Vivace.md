@@ -16,7 +16,7 @@ This tutorial aims to introduce you to cross-platform game programming in C/C++ 
 
 In addition to teaching you the basics of Allegro's API, we'll have a look at some common concepts, patterns and pitfalls in program structure and game design.
 
-As with most of this wiki, we'll assume you have some basic knowledge of [[C/C++ programming|Learning C]] and have a compiler set up with Allegro installed. [[Read the Quickstart|Quickstart]] first if not.
+As with most of this wiki, we'll assume you have some basic knowledge of [[C/C++ programming|Learning C]] and have a compiler set up with Allegro installed. If not, [[read the Quickstart|Quickstart]] first.
 
 <details>
 <summary>Why 'vivace'?</summary>
@@ -27,13 +27,33 @@ This tutorial is based on an ancient (but brilliant) tutorial of the same name, 
 *Allegro*, as you may know, is also a musical tempo marking - meaning *fast, quick, lively*. *Vivace* (vee-vah-chay) is the tempo marking just above *allegro*, and *allegro vivace* is even faster. You might see where we're going with this...
 </details>
 
-### Before we start...
+Ready? The conductor is now raising his baton.
 
-> **TODO:** trim this; it's far wordier than necessary. Put the additional detail in a `<details>` dropdown.
+## Basic game structure
 
-This tutorial is employing a top-down approach, which means that we begin with broad and general concepts that are important to understand when trying to create your first game and then delve deeper into how you actually implement these concepts using Allegro 5.
+> TODO
 
-Reading only this tutorial won't be enough though. It is always a good idea to consult the manual when new things are introduced to learn about the intricacies that is outside this tutorial's scope. The examples included in the Allegro 5 distribution are also a good resource for learning how to use the library, as they often focus on one detail of the library in an often straight-forward manner. It is also important to try out everything yourself. Play around with the soure code, and try to make it your own. A lot of what you need to know is often learnt best by experience.
+## Graphics
+
+> TODO
+
+## Input
+
+> TODO
+
+## Sound
+
+> TODO
+
+## Gameplay
+
+> TODO
+
+### Epilogue
+
+Well done for getting this far. But now, the bad news: reading only this tutorial won't be enough!
+
+The examples included in the Allegro 5 distribution are also a good resource for learning how to use the library, as they often focus on one detail of the library in an often straight-forward manner. It is also important to try out everything yourself. Play around with the source code you compiled above, and try to make it your own. A lot of what you need to know is often learnt best by experience.
 
 A general piece of advice is to start small. Don't aim to create a complete game at first. Begin with the parts that make up a game, like making things move, responding to user input, etc. The first games you create should be simple, but they don't necessarily have to be clones of Pong or Tetris. Try to think of a fun game mechanic and implement that. When the core gameplay is done, only then should you focus your attention on the details and polishing. A common mistake is to try to create an RPG (or worse, an MMORPG) as your first serous attempt at creating games. If you're not a genius, it's often too hard without the right amount of experience.
 
@@ -43,6 +63,6 @@ If your ideas are too complicated, the above point applies again -- the more gam
 
 Last of all, games are supposed to be fun; that's their purpose. You cannot write a fun game if you're not enjoying writing it. Good luck!
 
-## *snip*
+## What next?
 
-> TODO.
+> TODO
