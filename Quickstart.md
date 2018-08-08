@@ -89,6 +89,8 @@ If you're running another OS or want to do something that's not possible with th
 
 </details>
 
+If you're having problems installing, refer to the [in-depth instructions](Installation-in-depth).
+
 ## Hello World
 
 Once you've installed Allegro, you can check that it compiles into a simple program.
