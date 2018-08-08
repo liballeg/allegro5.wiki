@@ -92,13 +92,49 @@ There's already quite a lot going on here, so let's explain it:
 
 ### Initialization
 
-The first portion of the code sets up the bits of Allegro that are necessary to display the window, show the "hello world" text, and then quit when the user presses a key. We'll go over each block in turn.
+The first portion of the code sets up the bits of Allegro that are necessary to display the window, show the "hello world" text, and then quit when the user presses a key. We'll go over the most important bits:
 
 ```c
 al_init();
 ```
 
 Allegro has to set up some bare essentials before you use any of its functions - [with some exceptions](https://liballeg.org/a5docs/trunk/native_dialog.html#al_show_native_message_box). `al_init()` does this.
+
+```c
+al_install_keyboard();
+```
+
+Believe it or not, accepting keyboard input to your program isn't mandatory! This sets that up.
+
+```c
+ALLEGRO_TIMER* timer = al_create_timer(1.0 / 30.0);
+ALLEGRO_EVENT_QUEUE* queue = al_create_event_queue();
+```
+
+We need a timer and a queue to ensure the game runs at a consistent speed; we'll come back to this later on.
+
+*For bonus points, guess what `1.0 / 30.0` is referring to...*
+
+```c
+ALLEGRO_DISPLAY* disp = al_create_display(320, 200);
+```
+
+This tells Allegro to create a 320x200 pixel window. If you're on a newer Mac with a retina display, this may be small! Fret not - we'll remedy this later on.
+
+```c
+ALLEGRO_FONT* font = al_create_builtin_font();
+```
+
+Allegro can read in various font formats (including TTF) - but for simplicity's sake, we've used the built-in pixel font that comes with it.
+
+```c
+al_register_event_source(queue, al_get_keyboard_event_source());
+al_register_event_source(queue, al_get_timer_event_source(timer));
+```
+
+We'll get on to Allegro's events system shortly. These lines effectively say that we're interested in reacting to keyboard events in addition to the timer we set up earlier.
+
+### The main loop
 
 ---
 
