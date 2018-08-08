@@ -26,6 +26,7 @@ This tutorial is based on an ancient (but brilliant) tutorial of the same name, 
 
 *Allegro*, as you may know, is also a musical tempo marking - meaning *fast, quick, lively*. *Vivace* (vee-vah-chay) is the tempo marking just above *allegro*, and *allegro vivace* is even faster. You might see where we're going with this...
 </details>
+<br>
 
 Ready? The conductor is now raising his baton.
 
@@ -49,7 +50,7 @@ Ready? The conductor is now raising his baton.
 
 > TODO
 
-### Epilogue
+## Epilogue
 
 Well done for getting this far. But now, the bad news: reading only this tutorial won't be enough!
 
@@ -61,8 +62,7 @@ A big issue in writing games is inspiration -- if you can't think of something t
 
 If your ideas are too complicated, the above point applies again -- the more games you write, the better you are at writing them and the more games you are able to write. In almost all situations for beginners, the key point is to start simple and get a working game early on, then build up from there. This technique does have its disadvantages but for now it should be fine.
 
-Last of all, games are supposed to be fun; that's their purpose. You cannot write a fun game if you're not enjoying writing it. Good luck!
+Last of all, games are supposed to be fun; that's their purpose. You cannot write a fun game if you're not enjoying writing it.
 
-## What next?
-
-> TODO
+Good luck!<br>
+-- Your friendly neighbourhood wiki writers
