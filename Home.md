@@ -15,9 +15,9 @@
 
 ## Documentation
 
-* **TODO:** portability, ...
+* **[Reference manual](https://liballeg.org/a5docs/trunk/)**
 * [Installation in-depth](wiki/Installation-in-depth)
-* [Reference manual](https://liballeg.org/a5docs/trunk/)
+* **TODO:** portability, ...
 
 ## Getting help
 
