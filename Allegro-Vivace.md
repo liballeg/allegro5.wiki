@@ -4,13 +4,15 @@ This is a tutorial aimed at helping people learn how to write games in C/C++ for
 
 It is based on an ancient (but brilliant) tutorial written by George Foot, which is [still available to read](http://www.glost.eclipse.co.uk/gfoot/vivace/vivace.html) should you fancy seeing how Allegro used to look.
 
-The goal is to introduce the reader to the Allegro 5 game programming library and basic game programming concepts that are of importance.
+Its goal is to introduce the reader to the Allegro 5 game programming library and basic game programming concepts that are of importance.
 
 ### Target audience
 
 This tutorial assumes at least a basic knowledge of [[C/C++ programming|Learning C]]. It also assumes that you know what Allegro 5 is, where to get it and how to install and set it up so that it works with the compiler of your choice. If you haven't done that, [[read the Quickstart|Quickstart]].
 
-### How to read Allegro Vivace
+### Before we start...
+
+> **TODO:** trim this; it's far wordier than necessary.
 
 This tutorial is employing a top-down approach, which means that we begin with broad and general concepts that are important to understand when trying to create your first game and then delve deeper into how you actually implement these concepts using Allegro 5.
 
@@ -25,3 +27,5 @@ If your ideas are too complicated, the above point applies again -- the more gam
 Last of all, games are supposed to be fun; that's their purpose. You cannot write a fun game if you're not enjoying writing it. Good luck!
 
 ## *snip*
+
+> TODO.
