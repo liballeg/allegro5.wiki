@@ -12,11 +12,15 @@
 * [Creating OSX bundles](wiki/Creating-OSX-bundles)
 * [Porting Allegro 4 to 5](wiki/Porting-Allegro-4-to-5)
 
+## Documentation
+
+* [Reference manual](https://liballeg.org/a5docs/trunk/)
+
 ## Developing Allegro
 
 We welcome contributions to Allegro from anyone.
 
-* If you'd like to report a bug or suggest a feature, [open an issue](https://github.com/liballeg/allegro5/issues/new).
+* [Open an issue](https://github.com/liballeg/allegro5/issues/new) if you'd like to report a bug or suggest a feature.
   * Even better, [fork the repository](https://github.com/liballeg/allegro5/fork) and [submit a pull request](https://github.com/liballeg/allegro5/compare).
   * Check first that nobody's submitted the same [issue](https://github.com/liballeg/allegro5/issues) or [pull request](https://github.com/liballeg/allegro5/pulls).
 * [Official list of contributors](https://github.com/liballeg/allegro5/blob/master/CONTRIBUTORS.txt)
