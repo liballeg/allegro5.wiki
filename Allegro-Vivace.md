@@ -88,7 +88,25 @@ int main()
 </details>
 <br>
 
-There's already quite a lot going on here. However, there are already some things that'll need changing if we're going to go far beyond a simple hello. So, let's spruce it up:
+There's already quite a lot going on here, so let's explain it:
+
+### Initialization
+
+The first portion of the code sets up the bits of Allegro that are necessary to display the window, show the "hello world" text, and then quit when the user presses a key. We'll go over each block in turn.
+
+```c
+al_init();
+```
+
+Allegro has to set up some bare essentials before you use any of its functions - [with some exceptions](https://liballeg.org/a5docs/trunk/native_dialog.html#al_show_native_message_box). `al_init()` does this.
+
+---
+
+We've covered quite a lot with the "hello world" example, but there are already some things that'll need changing if we're going to go far beyond a simple hello.
+
+Perhaps most importantly, we aren't performing any checks in our initialization - which means the program could crash without explanation in the case of a minor error!
+
+So, let's spruce it up:
 
 <details>
 <summary>View source</summary>
@@ -188,22 +206,7 @@ int main()
 </details>
 <br>
 
-We're already up to a beefy 90 lines of code, so let's dive into how it works...
-
-### Initialization
-
-The first portion of the code sets up the bits of Allegro that are necessary to display the window, show the "hello world" text, and then quit when the user presses a key. We'll go over each block in turn.
-
-```c
-if(!al_init())
-{
-    printf("couldn't initialize allegro\n");
-    return 1;
-}
-```
-
-Allegro has to set up some bare essentials before you use any of its functions - [with some exceptions](https://liballeg.org/a5docs/trunk/native_dialog.html#al_show_native_message_box). `al_init()` does this; if it returns `false` (which is rare) there's been some internal problem.
-
+We're already up to a beefy 90 lines of code! I do hope you're still with us. Read on.
 
 ## Graphics
 
