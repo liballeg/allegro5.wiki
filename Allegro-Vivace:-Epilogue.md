@@ -1,4 +1,4 @@
-[[◀ Gameplay|Allegro Vivace: Gameplay]] | [[Allegro Vivace]]
+[[◀ Gameplay|Allegro Vivace: Gameplay]]
 
 Well done for getting this far. But now, the bad news: reading only this tutorial won't be enough!
 
