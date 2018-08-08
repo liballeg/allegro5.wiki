@@ -207,9 +207,11 @@ if(redraw && al_is_event_queue_empty(queue))
 }
 ```
 
-If the program's "advance-one-frame" logic has recently executed - and there aren't any other events left to deal with - it's time to execute what is traditionally the most compute-intensive part of the game: rendering a frame to the screen.
+If the program hasn't rendered a frame since its "advance-one-frame" logic last executed - *and* there aren't any other events left to deal with - it's time to execute what is traditionally the most compute-intensive part of the game: the rendering itself.
 
 Here, `al_clear_to_color` clears the screen to black, `al_draw_text` draws `Hello world!` in white to the top-left corner of the window, and finally `al_flip_display` commits the result. We then reset the `redraw` flag until it's time to draw the next frame.
+
+Also worth mentioning is `al_map_rgb`. The three values passed to it are, trivially, `red, green, blue` on a scale of 0 to 255 (ie. 8 bits per color). Try changing the background to something other than black.
 
 ---
 
