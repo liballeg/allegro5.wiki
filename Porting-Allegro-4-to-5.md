@@ -3,19 +3,19 @@
 This article is incomplete and needs some revision or has some pending TODOs. Please help by editing and finishing it. When the article becomes complete, you may remove this block.
 </blockquote>
 
-= a4_aux.c =
+# a4_aux.c
 
 Versions of Allegro 4.9.19 and greater started shipping with a basic compatibility layer that translates Allegro 4 function calls (actually rewrites the functions) into Allegro 5 calls. The files are located in demos/speed and are named a4_aux.c and a4_aux.h. These could be helpful porting aids. The game "Speed" written by Shawn Hargreaves for Speedhack 1999 has been ported (as you may have already guessed) to Allegro 5 using this thin wrapper. Check out the source releases or svn for these files.
 
-= Documentation =
+# Documentation
 
-Just like with A4, also in A5 the developers try to maintain a high quality and up-to-date reference manual - it always should be your first stop to look up how something is supposed to work: http://docs.liballeg.org
+Just like with A4, also in A5 the developers try to maintain a high quality and up-to-date reference manual - it always should be your first stop to look up how something is supposed to work: http://liballeg.org/a5docs/trunk
 
-= Mainloop and events =
+# Mainloop and events
 
 Your A4 mainloop likely looked like:
 
-<syntaxhighlight lang="c">
+```c
 volatile int ticks;
 void timer(void) {ticks++;}
 
@@ -39,14 +39,13 @@ while (1) {
 
     rest(1);
 }
-</syntaxhighlight>
+```
 
 With various variations as how to handle frame skipping and other things. The main points are that input was polled, timing was done by installing a timer, and the loop was constructed so rest(1) would be executed whenever nothing else was to do.
 
 With A5, everything is events based, so you would do something like:
 
-<syntaxhighlight lang="c">
-
+```c
 al_install_timer(1.0 / FPS);
 
 ...
@@ -66,30 +65,32 @@ while (1) {
         need_redraw = false;
     }
 }
-</syntaxhighlight>
+```
 
 Once you understand what is happening, this is a much cleaner solution. Whenever any input occurs, you get an event instantly. So you could have more fine-controlled input handling than in A4, or otherwise just collect input until the next game tick so it would work like A4. Similar, you get an event now at the exact time the timer ticks. There is no more need for something like rest(1), as your program will not even run as long as there are no events (al_wait_for_event will only return once there is a new event). There are again various ways to deal with frame skipping and other things - everything possible in A4 is still possible in A5.
 
-= Graphics =
+# Graphics
 
 A5 uses floating point coordinates. While it needs some time to get used to, it often leads to clearer code, and is the only way to properly deal with sub-pixel accuracy (which was impossible with A4).
 
-A detailed explanation can be found at [[Grid Coordinates vs. Pixel Coordinates]].
+A detailed explanation can be found at [in the manual](https://liballeg.org/a5docs/trunk/primitives.html#pixel-precise-output).
 
 All graphics are blitted to the last selected target bitmap, which you can change with:
 
-<source lang="c">al_set_target_bitmap( bmp)</source>
+```c
+al_set_target_bitmap(bmp)
+```
 
-== General ==
+## General
 
 Some general changes:
 
-* Colors: <source lang="c">int color = makecol( r, g, b)</source> will be <source lang="c">ALLEGRO_COLOR color = al_map_rgb( r, g, b)</source>
-* Components of color: <source lang="c">r = getr( color); g = getg( color); b = getb( color)</source> will be <source lang="c">al_unmap_rgb( color, &r, &g, &b);</source>
-* Change pixel: <source lang="c">putpixel( bmp, x, y, c)</source> will be <source lang="c">al_put_pixel( x, y, c)</source>
-* Clear bitmaps: <source lang="c">clear( bmp);</source> will be <source lang="c">al_clear_to_color( al_map_rgb( 0, 0, 0))</source>
+* Colors: `int color = makecol(r, g, b)` will be `ALLEGRO_COLOR color = al_map_rgb(r, g, b)`
+* Components of color: `r = getr(color); g = getg(color); b = getb(color)` will be `al_unmap_rgb(color, &r, &g, &b);`
+* Change pixel: `putpixel(bmp, x, y, c)` will be `al_put_pixel(x, y, c)
+* Clear bitmaps: `clear(bmp);` will be `al_clear_to_color(al_map_rgb(0, 0, 0))`
 
-== Drawing primitives ==
+## Drawing primitives
 
 You need the primitives addon, to draw following figures. To run the code, you need initialize it before:
 <source lang="c">#include <allegro5/allegro_primitives.h>
