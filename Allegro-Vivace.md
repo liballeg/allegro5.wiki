@@ -12,9 +12,9 @@
 
 ## Introduction
 
-This is a tutorial aimed at helping people learn how to write games in C/C++ for various platforms (e.g. Windows, macOS, Linux and others), using the Allegro 5 game programming library.
+This tutorial aims to introduce you to cross-platform game programming in C/C++ using the Allegro 5 game programming library.
 
-Its goal is to introduce the reader to the Allegro 5 game programming library and basic game programming concepts that are of importance.
+In addition to teaching you the basics of Allegro's API, we'll have a look at some common concepts, patterns and pitfalls in program structure and game design.
 
 <details>
 <summary>Why "vivace"?</summary>
