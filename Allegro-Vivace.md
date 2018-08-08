@@ -88,11 +88,22 @@ int main()
 </details>
 <br>
 
-There's already quite a lot going on here, so let's explain it:
+There's already quite a lot going on here, so let's explain it. Copy the above code into your text editor or IDE and view it in parallel to this page if you can; this'll help you keep track.
+
+### Header files
+
+```c
+#include <allegro5/allegro5.h>
+#include <allegro5/allegro_font.h>
+```
+
+Allegro consists of a core library and several add-ons. Most games utilizing Allegro will make use of several of the add-ons.
+
+Allegro's core doesn't include the facility to render text, so for our "hello world" program, we'll need the font add-on included.
 
 ### Initialization
 
-The first portion of the code sets up the bits of Allegro that are necessary to display the window, show the "hello world" text, and then quit when the user presses a key. We'll go over the most important bits:
+The first portion of the code sets up the bits of Allegro that are necessary to display the window, show the "hello world" text, and then quit when the user presses a key.
 
 ```c
 al_init();
@@ -135,6 +146,70 @@ al_register_event_source(queue, al_get_timer_event_source(timer));
 We'll get on to Allegro's events system shortly. These lines effectively say that we're interested in reacting to keyboard events in addition to the timer we set up earlier.
 
 ### The main loop
+
+The vast majority of games implement a *main loop*. True to its word, it's a piece of code that loops continuously and has the following responsibilities:
+
+* Accept input from the player (if given).
+* Advance the game's variables by a single frame.
+* Render the graphics according to the variables.
+
+These don't always happen in precisely the same order. The important thing is that the game calculates what'll happen within the next frame, and - ideally - renders that frame to the screen before it's time to calculate the frame after that.
+
+If the draw isn't quick enough, you'll get [frameskip](https://en.wiktionary.org/wiki/frameskip). This won't be a concern when we're just writing "hello" to the screen over and over again though!
+
+```c
+bool redraw = true;
+ALLEGRO_EVENT event;
+
+al_start_timer(timer);
+while(1)
+{
+    // ...
+```
+
+The loop begins here. You'll notice that we started the timer just before the loop began.
+
+```c
+al_wait_for_event(queue, &event);
+```
+
+At this point, the program's process will effectively go to sleep until something relevant happens. You'll recall that we called `al_register_event_source` above; this was to ensure that when the user presses a key or that it's time to advance a frame, `al_wait_for_event` will finally return, and `event` will contain useful information on what just happened.
+
+```c
+if(event.type == ALLEGRO_EVENT_TIMER)
+    redraw = true;
+```
+
+So, now we can see what the event was. If the timer fired, it's time to advance a frame!
+
+But, because absolutely nothing in the "hello world" program changes between frames, we only need to set the `redraw` flag. We'll use that later on.
+
+```c
+else if((event.type == ALLEGRO_EVENT_KEY_DOWN) || (event.type == ALLEGRO_EVENT_DISPLAY_CLOSE))
+    break;
+```
+
+As you can see, there are two conditions here that will cause the loop to break:
+
+* `ALLEGRO_EVENT_KEY_DOWN`: the user just pressed a key
+* `ALLEGRO_EVENT_DISPLAY_CLOSE`: the user just signalled the window to close - normally this means they clicked the top-right-hand × button
+
+Have a look at the code; you'll notice that once the loop is broken, the program more or less immediately quits. That's our "press any key to exit" mechanism done!
+
+```c
+if(redraw && al_is_event_queue_empty(queue))
+{
+    al_clear_to_color(al_map_rgb(0, 0, 0));
+    al_draw_text(font, al_map_rgb(255, 255, 255), 0, 0, 0, "Hello world!");
+    al_flip_display();
+
+    redraw = false;
+}
+```
+
+If the program's "advance-one-frame" logic has recently executed - and there aren't any other events left to deal with - it's time to execute what is traditionally the most compute-intensive part of the game: rendering a frame to the screen.
+
+Here, `al_clear_to_color` clears the screen to black, `al_draw_text` draws `Hello world!` in white to the top-left corner of the window, and finally `al_flip_display` commits the result. We then reset the `redraw` flag until it's time to draw the next frame.
 
 ---
 
