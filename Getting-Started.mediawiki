@@ -1,4 +1,4 @@
-> This article has been lifted directly from the allegro.cc wiki with minimal modification. I've added the [Quickstart](Quickstart) as a slimmed-down version for fast setup. Regardless, this article needs editing. -dthompson
+<blockquote>This article has been lifted directly from the allegro.cc wiki with minimal modification. I've added the <a href="Quickstart">Quickstart</a> as a slimmed-down version for fast setup. Regardless, this article needs editing. -dthompson</blockquote>
 
 ==Requirements==
 If you want to use Allegro, you should be able to work comfortably with a computer and know the basics of programming in C or C++ either using an IDE or though the command line of your operating system. If you do not know how to program yet then please refer to the section [[#Learn C or C++|Learn C or C++]].
