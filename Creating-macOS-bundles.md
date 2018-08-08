@@ -1,6 +1,6 @@
 # Initial set up
 
-In this tutorial we will show you how to manually bundle your Allegro OSX app for distribution to other people.
+In this tutorial we will show you how to manually bundle your Allegro macOS app for distribution to other people.
 
 We will use this simple program to illustrate the main points:
 
@@ -48,7 +48,7 @@ gcc -o app app.c -lallegro -lallegro_image -lallegro_dialog -lallegro_main
 ./app
 ```
 
-If you try distributing this app to other computers you will most likely discover that it will not work because it depends on Allegro dylibs that are only installed on your computer. Of course you could get people to use homebrew to install them, but we can do better. We will create an OSX bundle which will encompass your binary, its data and all the shared libraries it uses.
+If you try distributing this app to other computers you will most likely discover that it will not work because it depends on Allegro dylibs that are only installed on your computer. Of course you could get people to use homebrew to install them, but we can do better. We will create a macOS bundle which will encompass your binary, its data and all the shared libraries it uses.
 
 # Fixing the working directory
 
@@ -144,6 +144,6 @@ App.app
         └── mysha.pcx
 ```
 
-As you can see, `dylibbundler` copied the dylibs your app uses, but more importantly it adjusted their internal search paths to be able to find each other (otherwise we'd just manually copy things over... it's just not that easy on OSX!).
+As you can see, `dylibbundler` copied the dylibs your app uses, but more importantly it adjusted their internal search paths to be able to find each other (otherwise we'd just manually copy things over... it's just not that easy on macOS!).
 
 That's it! Now you should be able to send your `App.app` to your friends and it should work.
