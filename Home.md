@@ -11,6 +11,7 @@
 * **[[Allegro Vivace]]** - the Allegro library tutorial
 * [[Learn C and C++|Learning C]]
 * [[Collision detection]]
+* [[Using premultiplied alpha]]
 * [[Creating macOS bundles]]
 * [[Porting Allegro 4 to 5]]
 
