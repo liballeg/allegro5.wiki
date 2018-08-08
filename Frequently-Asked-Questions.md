@@ -31,7 +31,6 @@ Yes.
 If you have just started learning C/C++, use whichever branch is easiest to install on your system.  If you have C/C++ experience and want to see what the Allegro API has to offer, use the work-in-progress branch.  If you formerly programmed in Allegro 4, spend an afternoon [[bringing yourself up to speed|Porting Allegro 4 to 5]] with the Allegro 5 API and use the work-in-progress branch.
 
 * [Which branch of Allegro should I use?](https://www.allegro.cc/forums/thread/615050)
-* For the long answer, [[see here.|Getting started#choosing-which-branch-of-allegro-to-use]]
 
 ## Installation
 
