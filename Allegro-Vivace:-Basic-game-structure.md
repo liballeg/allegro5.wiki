@@ -154,7 +154,7 @@ if(event.type == ALLEGRO_EVENT_TIMER)
     redraw = true;
 ```
 
-So, now we can see what the event was. If the timer fired, it's time to advance a frame!
+So, now we can see what the event was. In this case, if the timer fired an event - which it does once every 1/30th of a second - it's time to advance a frame. This means our game will aim to run at 30 frames per second.
 
 But, because absolutely nothing in the "hello world" program changes between frames, we only need to set the `redraw` flag. We'll use that later on.
 
