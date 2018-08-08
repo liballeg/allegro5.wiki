@@ -8,7 +8,8 @@
 
 ## Tutorials
 
-* **TODO:** Learn C and C++, Vivace, collision detection, ...
+* **TODO:** Vivace, collision detection, ...
+* [Learn C and C++](wiki/Learning-C)
 * [Creating macOS bundles](wiki/Creating-macOS-bundles)
 * [Porting Allegro 4 to 5](wiki/Porting-Allegro-4-to-5)
 
