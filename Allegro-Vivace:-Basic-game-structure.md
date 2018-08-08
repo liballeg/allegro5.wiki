@@ -165,10 +165,10 @@ else if((event.type == ALLEGRO_EVENT_KEY_DOWN) || (event.type == ALLEGRO_EVENT_D
 
 As you can see, there are two conditions here that will cause the loop to break:
 
-* `ALLEGRO_EVENT_KEY_DOWN`: the user just pressed a key
-* `ALLEGRO_EVENT_DISPLAY_CLOSE`: the user just signalled the window to close - normally this means they clicked the top-right-hand × button
+* [`ALLEGRO_EVENT_KEY_DOWN`](https://liballeg.org/a5docs/trunk/events.html#allegro_event_key_down): the user just pressed a key
+* [`ALLEGRO_EVENT_DISPLAY_CLOSE`](https://liballeg.org/a5docs/trunk/events.html#allegro_event_display_close): normally this means the user clicked the × button on the window
 
-Have a look at the code; you'll notice that once the loop is broken, the program more or less immediately quits. That's our "press any key to exit" mechanism done!
+Have a look at the `while` loop in context; you'll notice that once the loop is broken, the program more or less immediately quits. That's our "press any key to exit" mechanism sorted!
 
 ```c
 if(redraw && al_is_event_queue_empty(queue))
@@ -183,9 +183,15 @@ if(redraw && al_is_event_queue_empty(queue))
 
 If the program hasn't rendered a frame since its "advance-one-frame" logic last executed - *and* there aren't any other events left to deal with - it's time to execute what is traditionally the most compute-intensive part of the game: the rendering itself.
 
-Here, `al_clear_to_color` clears the screen to black, `al_draw_text` draws `Hello world!` in white to the top-left corner of the window, and finally `al_flip_display` commits the result. We then reset the `redraw` flag until it's time to draw the next frame.
+Here, [`al_clear_to_color()`](https://liballeg.org/a5docs/trunk/graphics.html#al_clear_to_color) clears the screen to black, [`al_draw_text()`](https://liballeg.org/a5docs/trunk/font.html#al_draw_text) draws `Hello world!` in white to the top-left corner of the window, and finally [`al_flip_display()`](https://liballeg.org/a5docs/trunk/display.html#al_flip_display) commits the result. We then reset the `redraw` flag until it's time to draw the next frame.
 
-Also worth mentioning is `al_map_rgb`. The three values passed to it are, trivially, `red, green, blue` on a scale of 0 to 255 (ie. 8 bits per color). Try changing both the background and text colors to something other than black.
+Also worth mentioning is [`al_map_rgb()`](https://liballeg.org/a5docs/trunk/graphics.html#al_map_rgb). The three values passed to it are (trivially) `red, green, blue` on a scale of 0 to 255.
+
+Try changing:
+
+* ...the background and text colors to something other than black.
+* ...the text itself.
+* ...where the text appears in the window. [(Hint)](https://liballeg.org/a5docs/trunk/font.html#al_draw_text)
 
 ### Shutdown
 
@@ -306,6 +312,8 @@ int main()
 </details>
 <br>
 
-We're already up to a beefy 90 lines of code! I do hope you're still with us. Read on.
+We're already up to a beefy 90 lines of code! The eagle-eyed among you may have noticed that we've also introduced a niftier `switch` statement to deal with events, and introduced a `done` variable. (bonus points: why do we now need this variable?)
+
+I do hope you're still with us. Read on.
 
 [[Graphics ▶|Allegro Vivace: Graphics]]
