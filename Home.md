@@ -8,8 +8,9 @@
 
 ## Tutorials
 
-* **TODO:** Vivace, collision detection, ...
+* **[[Allegro Vivace]]** - the Allegro library tutorial
 * [[Learn C and C++|Learning C]]
+* [[Collision detection]]
 * [[Creating macOS bundles]]
 * [[Porting Allegro 4 to 5]]
 
@@ -17,7 +18,8 @@
 
 * **[Reference manual](https://liballeg.org/a5docs/trunk/)**
 * [[Installation in-depth]]
-* **TODO:** portability, ...
+* [[Portability]]
+* ...
 
 ## Getting help
 
