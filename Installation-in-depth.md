@@ -65,88 +65,8 @@ These tutorials show how to build Allegro from it's sources, which is necessary 
 #### iOS
 * [[iOS and Allegro 5| Install Allegro on OSX for developing iOS Applications]].
 
-====Android====
+#### Android
 
 For an introduction how to use Allegro with Android see this page: [[Running_Allegro_applications_on_Android]]
 
 Or follow the directions in the README_android.txt found in the source distribution of Allegro.
-
-==Using Allegro==
-
-===Official Getting Started Guide===
-The [http://liballeg.org/a5docs/trunk/getting_started.html official getting started guide] is part of [http://liballeg.org/a5docs/trunk/ Allegro's official manual] and will introduce you to the parts of the Allegro API that you will most likely need for developing a game of an audiovisual application.
-
-===Tutorials===
-These tutorials teach you how to use [[Allegro 5]]. Starting with the absolute bare necessities of display creation, and extending into all the various add-ons for music, and fonts and primitives.
-
-These tutorials assume you are fairly competent in C or C++.
-
-* [[Allegro 5 API Tutorials]]
-* [[Allegro Vivace]]
-* [[Tilemap Example]]
-* [[Achieving Resolution Independence]]
-* [[CodingMadeEasy Allegro 5 youtube video series]]
-* [[Porting from A4 to A5]]
-
-==Problems Using Allegro==
-
-If you have problems using Allegro, this section provides help with what to do next.
-
-===Common Problems===
-* [[FAQ]] Check out the FAQ for frequently asked questions.
-* [[Loading Resources (Troubleshooting)|Problems When Loading Resources]]
-
-===Getting Help===
-At some point (usually sooner than later) you'll need help. There are two places where you can get help:
-
-* [http://www.allegro.cc allegro.cc] - This is best place to get help, with many knowlegeable and helpful users ready to be of assistance. Just sign up for an account, and ask your question on the forums.
-* #allegro at irc.freenode.net - The IRC often has people online that can provide live assistance. We sometimes get a little bit off-topic, but usually you'll find somebody to help you. You can access the IRC using your favorite desktop IRC client, or the [http://webchat.freenode.net/ webchat] (type in #allegro in the list of channels you want to join).
-
-==Resources==
-This section contains various online resources that may be of interest if you use or want to learn how to use Allegro.
-
-===API Reference===
-
-The manual will list every function and type that may be useful in your Allegro program:
-
-* [http://liballeg.org/a5docs/5.2.0/index.html Allegro 5.2.0 reference]
-* [http://liballeg.org/a5docs/5.0.11/index.html Allegro 5.0.11 reference]
-
-===Allegro Websites===
-The following three websites are the main Allegro websites with the most general purpose content.  Of course there are many other sites related to Allegro, but for the most part you can find links to them from these listed below.
-
-* [http://wiki.allegro.cc Allegro Wiki] You are here.  This is the official wiki (maintained by [http://www.allegro.cc/members/ThomasFjellstrom Thomas Fjellstrom]) for all things Allegro and includes helpful articles of all sorts.
-* [http://www.allegro.cc Allegro.cc] A community website (maintained by [http://www.allegro.cc/members/MatthewLeverton Matthew Leverton]) used mainly for the Depot (categorizes and hosts games) and the Forums. This is the best place to ask questions and keep in touch with the Allegro community.
-* [http://liballeg.org Official Allegro Website] The official website has the Allegro source, API reference, news, FAQs, etc.
-
-===External Recommended Websites===
-The following external web sites related to Allegro may be of interest to you.
-
-* [http://fixbyproximity.com/2d-game-development-course/ 2D Game Development Course using Allegro 5] - A set of video tutorials covering a wide variety of concepts needed to create simple games with Allegro 5
-* [http://www.youtube.com/playlist?list=PL6B459AAE1642C8B4 C++ Allegro 5 Made Easy] - A set of video tutorials covering a slightly different set of concepts than the above series
-* [http://anothergames.com/book/book Allegro 5 Book] - A set of tutorials that cover some basic usage of Allegro 5
-
-===Learn C or C++===
-* [http://www.eskimo.com/~scs/cclass/cclass.html] - An online C programming class.
-* [http://c.learncodethehardway.org/book/] - An online book that will teach you the basics of C programming. Recommended if you already know a different programming language than C.
-* [http://www.cplusplus.com CPlusPlus.com] - A set of tutorials and guides for learning C++. Highly recommended for those new to C++.
-
-==Unofficial Addons==
-
-* [[Allegro 5 Screenshot]]
-* [http://allegro5.org/algif5/ algif5] seamlessly integrates GIF animations
-
-==Allegro In Depth==
-
-===Concepts===
-* [[Hardware Portability]]
-* [[Memory Bitmap]]
-* [[Video Bitmap]]
-
-==Legacy==
-* [[Allegro 4]] - Allegro 4 is an older, deprecated version of Allegro. Don't use it for new projects unless you have very good reason to.
-
-
-==Miscellaneous and Historical Articles==
-* [[Allegro development]]
-* [[Allegro 5 April Fool's Thread]]
