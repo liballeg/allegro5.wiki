@@ -15,7 +15,8 @@
 
 ## Documentation
 
-* **TODO:** alternative installation methods, hardware portability, ...
+* **TODO:** portability, ...
+* [Installation in-depth](wiki/Installation-in-depth)
 * [Reference manual](https://liballeg.org/a5docs/trunk/)
 
 ## Getting help
