@@ -22,7 +22,7 @@ Its goal is to introduce the reader to the Allegro 5 game programming library an
 
 This tutorial is based on an ancient (but brilliant) tutorial of the same name, written by George Foot, which is [still available to read](http://www.glost.eclipse.co.uk/gfoot/vivace/vivace.html) should you fancy seeing how Allegro used to look.
 
-*Allegro*, as you may know, is also a musical tempo marking - meaning *fast, quick, lively*. *Vivace* is the tempo marking just above *allegro*, and *allegro vivace* is even faster. You might see where we're going with this...
+*Allegro*, as you may know, is also a musical tempo marking - meaning *fast, quick, lively*. *Vivace* (vee-vah-chay) is the tempo marking just above *allegro*, and *allegro vivace* is even faster. You might see where we're going with this...
 </details>
 
 ### Target audience
