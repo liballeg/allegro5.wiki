@@ -17,6 +17,12 @@
 * **TODO:** alternative installation methods, hardware portability, ...
 * [Reference manual](https://liballeg.org/a5docs/trunk/)
 
+## Getting help
+
+* [Frequently Asked Questions](#TODO) (FAQ)
+* [Allegro on StackOverflow](https://stackoverflow.com/questions/tagged/allegro+or+allegro5) (Q&A)
+* [Search](https://www.allegro.cc/forums/search/) the [Allegro.cc forums](https://www.allegro.cc/forums/)
+
 ## Developing Allegro
 
 We welcome contributions to Allegro from anyone.
