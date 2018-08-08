@@ -2,7 +2,7 @@
 
 ## Requirements
 
-If you want to use Allegro, you should be able to work comfortably with a computer and know the basics of programming in C or C++ either using an IDE or though the command line of your operating system. If you do not know how to program yet then please refer to the section [[#Learn C or C++|Learn C or C++]].
+If you want to use Allegro, you should be able to work comfortably with a computer and know the basics of programming in C or C++ either using an IDE or though the command line of your operating system. If you do not know how to program yet then please see [Learn C or C++](Learning-C).
 
 ## Installing Allegro
 
