@@ -1,4 +1,4 @@
-> **Outdated:** somebody should sift through and update this where needed - eg. Allegro on C90 [is debatable](https://github.com/liballeg/allegro5/pull/915). Remove this block when done.
+> **Outdated:** somebody should sift through and update this where needed - eg. Allegro on C90 [is dubious](https://github.com/liballeg/allegro5/pull/915). Remove this block when done.
 
 Every question on this page has really, truly been asked frequently.
 
