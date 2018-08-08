@@ -1,1 +1,1 @@
-Test
+[Allegro homepage](https://liballeg.org) | [Allegro.cc](https://allegro.cc) | [Reference manual](https://liballeg.org/a5docs/trunk/)
