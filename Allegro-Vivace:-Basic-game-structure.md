@@ -1,5 +1,7 @@
 [[◀ Introduction|Allegro Vivace]]
 
+---
+
 We'll begin by reminding ourselves of the "Hello World" program from the Quickstart:
 
 <details>
