@@ -4,7 +4,7 @@ If you're going to use Allegro, you'll need a grasp of the [C](https://en.wikipe
 
 Teaching C/C++ is beyond the scope of this wiki; most of the concepts we discuss here will assume you understand at least one of them. However, there are various tutorials elsewhere to help you get started quickly.
 
-**TODO:** find and link a modern tutorial (in addition to those on the old wiki)
+**TODO:** find and link a modern tutorial (in addition to those on the old wiki). If there really aren't any out there, screw it, write a primer here, remove the then-invalid "out-of-scope" comment.
 * [Try C in your browser](https://repl.it/languages/C)
 
 **TODO:** add note on other language bindings
