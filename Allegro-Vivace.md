@@ -12,7 +12,7 @@ This tutorial assumes at least a basic knowledge of [[C/C++ programming|Learning
 
 ### Before we start...
 
-> **TODO:** trim this; it's far wordier than necessary.
+> **TODO:** trim this; it's far wordier than necessary. Put the additional detail in a `<details>` dropdown.
 
 This tutorial is employing a top-down approach, which means that we begin with broad and general concepts that are important to understand when trying to create your first game and then delve deeper into how you actually implement these concepts using Allegro 5.
 
