@@ -1,3 +1,5 @@
+> **Incomplete:** Vivace never got completed on the old wiki; I'm currently in the process of correcting this. -dthompson
+
 ### Contents
 
 1. [Introduction](#introduction)
@@ -35,6 +37,8 @@ A big issue in writing games is inspiration -- if you can't think of something t
 If your ideas are too complicated, the above point applies again -- the more games you write, the better you are at writing them and the more games you are able to write. In almost all situations for beginners, the key point is to start simple and get a working game early on, then build up from there. This technique does have its disadvantages but for now it should be fine.
 
 Last of all, games are supposed to be fun; that's their purpose. You cannot write a fun game if you're not enjoying writing it. Good luck!
+
+> **TODO:** etymology.
 
 ## *snip*
 
