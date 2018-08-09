@@ -44,6 +44,15 @@ Add `allegro5/allegro_image.h` as an include; you should now have four:
 #include <allegro5/allegro_image.h>
 ```
 
+Secondly, before the call to [`al_load_bitmap()`](https://liballeg.org/a5docs/trunk/graphics.html#al_load_bitmap), you'll need to use [`al_init_image_addon()`](https://liballeg.org/a5docs/trunk/image.html#al_init_image_addon):
+
+```c
+al_init_image_addon();
+
+ALLEGRO_BITMAP* mysha = al_load_bitmap("mysha.png");
+// ...
+```
+
 Additionally, you'll need to keep a slightly-altered "compile and run" command to hand, as you'll need to instruct it to [link](https://en.wikipedia.org/wiki/Linker_(computing)) the image addon.
 
 If you're not using Visual Studio, this will most likely do the trick:
