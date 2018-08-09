@@ -249,7 +249,7 @@ int main()
         return 1;
     }
 
-    ALLEGRO_DISPLAY* disp = al_create_display(320, 200);
+    ALLEGRO_DISPLAY* disp = al_create_display(640, 480);
     if(!display)
     {
         printf("couldn't initialize display\n");
@@ -312,7 +312,7 @@ int main()
 </details>
 <br>
 
-We're already up to a beefy 90 lines of code! The eagle-eyed among you may have noticed that we've also introduced a niftier `switch` statement to deal with events, and introduced a `done` variable.
+We're already up to a beefy 90 lines of code! The eagle-eyed among you may have noticed that we've also increased the resolution to 640x480, introduced a niftier `switch` statement to deal with events, and added a `done` variable.
 
 *Bonus points: why do we now need that variable?*
 
