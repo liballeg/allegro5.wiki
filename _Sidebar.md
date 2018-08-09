@@ -1,6 +1,6 @@
 * [[Home]]
 * [[Quickstart]]
 * [[Tutorials]]
-* [[Documentation]]
+* [[Documentation|Home#documentation]]
 * [[Getting help|Home#getting-help]]
 * [[Developing Allegro|Home#developing-allegro]]
