@@ -25,6 +25,17 @@ if(!mysha)
 }
 ```
 
+At the end of the program, add a corresponding call to [`al_destroy_bitmap()`](https://liballeg.org/a5docs/trunk/graphics.html#al_destroy_bitmap):
+
+```c
+al_destroy_bitmap(mysha);
+
+al_destroy_font(font);
+al_destroy_display(disp);
+al_destroy_timer(timer);
+al_destroy_event_queue(queue);
+```
+
 Then compile and run your program. However, you should prepare yourself for disappointment; the program's window will immediately disappear and you'll note the `printf()` doing its job in your terminal window:
 
 ```
@@ -47,7 +58,11 @@ Add `allegro5/allegro_image.h` as an include; you should now have four:
 Secondly, before the call to [`al_load_bitmap()`](https://liballeg.org/a5docs/trunk/graphics.html#al_load_bitmap), you'll need to use [`al_init_image_addon()`](https://liballeg.org/a5docs/trunk/image.html#al_init_image_addon):
 
 ```c
-al_init_image_addon();
+if(!al_init_image_addon())
+{
+    printf("couldn't initialize image addon\n");
+    return 1;
+}
 
 ALLEGRO_BITMAP* mysha = al_load_bitmap("mysha.png");
 // ...
@@ -80,5 +95,9 @@ al_draw_bitmap(mysha, 100, 100, 0);
 
 al_flip_display();
 ```
+
+Then compile and run again. Mysha should grace you with her presence.
+
+![Blessed be the mouse.](https://dougthompson.co.uk/img/helloworld-mysha.png)
 
 > TODO
