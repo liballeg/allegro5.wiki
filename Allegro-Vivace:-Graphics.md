@@ -202,11 +202,32 @@ int main()
 </details>
 <br>
 
-This is so we can make sure we're all on the same page - but additionally, the code we've been working on will now have exceeded 100 lines!
+This is so we can make sure we're all on the same page, but additionally to slim it down a bit. The code we've been working on will now have exceeded 100 lines - not that there's anything wrong with that number, but we're in the business of keeping things as concise as possible.
 
-So, we've slimmed it down with a helper function, `must_init()`, to make our initialization phase a bit less unruly with a slick check that each step executes successfully. If it doesn't, it outputs what failed to the terminal and exits immediately (like what we had before with the multiple `printf()` and `return` statements).
+```c
+must_init(al_init(), "allegro");
+```
 
-### Drawing shapes
+So, we've added a helper function, `must_init()`, to make our initialization phase a bit less unruly with a slick check that each step executes successfully. If it doesn't, the failure is printed to the terminal and the program exits immediately  - like what we had before with the multiple `printf()` and `return` statements.
+
+### Drawing primitives
+
+In world of games development, simple lines, shapes and points are referred to as **primitives**.
+
+Allegro has an addon for these - so again, you'll need to include it. Append this to the list at the top of your code:
+
+```c
+#include <allegro5/allegro_primitives.h>
+```
+
+Then you'll need to link it. Visual Studio users should do as they did for `image`, but with `primitives` instead. Most other users can use the below to compile and run their program from this point on:
+
+```bash
+gcc hello.c -o hello $(pkg-config allegro-5 allegro_font-5 allegro_image-5 allegro_primitives-5 --libs --cflags)
+./hello
+```
+
+> TODO
 
 ### Animation
 
