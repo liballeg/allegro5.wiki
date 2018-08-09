@@ -251,7 +251,7 @@ int main()
     }
 
     ALLEGRO_DISPLAY* disp = al_create_display(640, 480);
-    if(!display)
+    if(!disp)
     {
         printf("couldn't initialize display\n");
         return 1;
