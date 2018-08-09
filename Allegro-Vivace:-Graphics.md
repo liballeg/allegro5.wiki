@@ -202,7 +202,9 @@ int main()
 </details>
 <br>
 
-This is so we can make sure we're all on the same page, but additionally, the code we've been working on will now have exceeded 100 lines! So, we've introduced a helper function, `must_init()`, to make our initialization phase a bit less unruly.
+This is so we can make sure we're all on the same page - but additionally, the code we've been working on will now have exceeded 100 lines!
+
+So, we've slimmed it down with a helper function, `must_init()`, to make our initialization phase a bit less unruly by checking that each step executes successfully. If it doesn't, it outputs what failed to the terminal and exits immediately (like what we had before with the multple `printf()` and `return` statements).
 
 ### Drawing shapes
 
