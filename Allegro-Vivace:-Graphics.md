@@ -107,71 +107,46 @@ Try:
 * ...making the text appear on top of Mysha (it'll currently be underneath).
 * ...[changing Mysha's color.](https://liballeg.org/a5docs/trunk/graphics.html#al_draw_tinted_bitmap)
 
-Grab the code below once you're finished messing about; this will make sure we're all on the same page going forward.
+Grab the code below once you're finished messing about.
 
 <details>
 <summary>View source</summary>
 
 ```c
 #include <stdio.h>
+#include <stdlib.h>
 #include <allegro5/allegro5.h>
 #include <allegro5/allegro_font.h>
 #include <allegro5/allegro_image.h>
 
+void must_init(bool test, const char *description)
+{
+    if(test) return;
+
+    printf("couldn't initialize %s\n", description);
+    exit(1);
+}
+
 int main()
 {
-    if(!al_init())
-    {
-        printf("couldn't initialize allegro\n");
-        return 1;
-    }
-
-    if(!al_install_keyboard())
-    {
-        printf("couldn't initialize keyboard\n");
-        return 1;
-    }
+    must_init(al_init(), "allegro");
+    must_init(al_install_keyboard(), "keyboard");
 
     ALLEGRO_TIMER* timer = al_create_timer(1.0 / 30.0);
-    if(!timer)
-    {
-        printf("couldn't initialize timer\n");
-        return 1;
-    }
+    must_init(timer, "timer");
 
     ALLEGRO_EVENT_QUEUE* queue = al_create_event_queue();
-    if(!queue)
-    {
-        printf("couldn't initialize queue\n");
-        return 1;
-    }
+    must_init(queue, "queue");
 
     ALLEGRO_DISPLAY* disp = al_create_display(640, 480);
-    if(!disp)
-    {
-        printf("couldn't initialize display\n");
-        return 1;
-    }
+    must_init(disp, "display");
 
     ALLEGRO_FONT* font = al_create_builtin_font();
-    if(!font)
-    {
-        printf("couldn't initialize font\n");
-        return 1;
-    }
+    must_init(font, "font");
 
-    if(!al_init_image_addon())
-    {
-        printf("couldn't initialize image addon\n");
-        return 1;
-    }
-
+    must_init(al_init_image_addon(), "image addon");
     ALLEGRO_BITMAP* mysha = al_load_bitmap("mysha.png");
-    if(!mysha)
-    {
-        printf("couldn't load mysha\n");
-        return 1;
-    }
+    must_init(mysha, "mysha");
 
     al_register_event_source(queue, al_get_keyboard_event_source());
     al_register_event_source(queue, al_get_timer_event_source(timer));
@@ -225,6 +200,9 @@ int main()
 ```
 
 </details>
+<br>
+
+This is so we can make sure we're all on the same page, but additionally, the code we've been working on will now have exceeded 100 lines! So, we've introduced a helper function, `must_init()`, to make our initialization phase a bit less unruly.
 
 ### Drawing shapes
 
