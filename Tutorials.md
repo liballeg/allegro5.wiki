@@ -16,8 +16,9 @@
 
 ## Structure
 
+* [[Spritesheets]]
 * [[Using PhysicsFS]]
-* [[Using include guards properly]]
+* [[Include guards]]
 
 ## Deployment
 
