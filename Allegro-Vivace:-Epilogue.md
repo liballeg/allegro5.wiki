@@ -18,11 +18,13 @@ A common mistake is to try to create an RPG (or worse, an MMORPG) as your first 
 
 ### Inspiration
 
-This is a big issue when writing games. If you can't think of something to write, then you can't write it. At first you will probably either not think of anything, or think of too many ideas which seem far too complicated to implement. If you can't think of anything, relax and read this tutorial. Use the example programs as a base, add new things to them and personalise them. As you read through you will get a better idea of what can and cannot be done.
+This is a big issue when writing games. Trivially, if you can't think of something to write, then you can't write it. At first you'll probably either come up with nothing, or you'll have so many complex and colorful ideas that you'll struggle to commit them to paper - yet alone consider how you might implement them.
 
-Look at commercial games, too - see if you can firstly see how they do what they do, and secondly improve upon them. Don't assume it's completely out of reach - as you gain experience you will be able to see different ways of doing things. Remember, the authors wrote it somehow; it must be possible.
+If you can't think of anything - relax, drink some water, go for a walk (yes you, heave yourself out of your mother's basement and up into the outside world). Don't demand that you come up with the next Super Mario Bros here and now. Heck, maybe even re-read this tutorial; use the example programs as a base, add new things to them and personalise them more. You'll get a better idea of what can and cannot be done.
 
-If your ideas are too complicated, the above point applies again - the more games you write, the better you are at writing them and the more games you are able to write. In almost all situations for beginners, the key point is to start simple and get a working game early on, then build up from there. This technique does have its disadvantages but for now it should be fine.
+Look at commercial games, too - while you play, consider how each mechanic might be implemented. Even better, think about how they could be improved! Don't assume it's completely out of reach; as you gain experience, you'll be able to see different ways of doing things. Remember, the authors wrote it somehow; it must be possible. [Even without a Nintendo-sized studio to hand.](https://all-things-andy-gavin.com/2011/02/02/making-crash-bandicoot-part-1/)
+
+If your ideas are too many and complex, the above point still stands: the more games you write, the better you'll become at writing them. Just start simple and get a working game early on, then build upon what you've got. Try implementing bits of the gameplay you've imagined, and see whether they're enjoyable; even better, refine them as you go. You don't have to treat your original ideas as sacred.
 
 ### Bon voyage
 
