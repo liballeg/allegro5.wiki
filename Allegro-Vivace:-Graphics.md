@@ -35,9 +35,10 @@ The reason being: we need to use the image addon. You'll need to get used to app
 
 #### Applying an addon
 
-Add `allegro5/allegro_image.h` as an include; you should now have three:
+Add `allegro5/allegro_image.h` as an include; you should now have four:
 
 ```c
+#include <stdio.h>
 #include <allegro5/allegro5.h>
 #include <allegro5/allegro_font.h>
 #include <allegro5/allegro_image.h>
