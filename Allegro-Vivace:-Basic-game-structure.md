@@ -122,7 +122,7 @@ We'll get on to Allegro's events system shortly. Our calls to [`al_register_even
 The vast majority of games implement a *main loop*. True to its word, it's a piece of code that loops continuously and has the following responsibilities:
 
 * Accept input from the player (if given).
-* Advance the game's variables by a single frame.
+* Advance the game's variables by a single frame - this is often called the **game logic**.
 * Render the graphics according to the variables.
 
 These don't always happen in precisely the same order. The important thing is that the game calculates what'll happen within the next frame, and - ideally - renders that frame to the screen before it's time to calculate the frame after that.
