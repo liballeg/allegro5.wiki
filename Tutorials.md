@@ -2,6 +2,7 @@
 
 * **[[Allegro Vivace]]** - the Allegro library tutorial
 * [[Learn C and C++|Learning C]]
+* [Official getting started guide](https://liballeg.org/a5docs/trunk/getting_started.html)
 
 ## Graphics
 
