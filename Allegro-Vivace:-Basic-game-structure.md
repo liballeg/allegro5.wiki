@@ -185,7 +185,7 @@ If the program hasn't rendered a frame since its "advance-one-frame" logic last 
 
 Here, [`al_clear_to_color()`](https://liballeg.org/a5docs/trunk/graphics.html#al_clear_to_color) clears the screen to black, [`al_draw_text()`](https://liballeg.org/a5docs/trunk/font.html#al_draw_text) draws `Hello world!` in white to the top-left corner of the window, and finally [`al_flip_display()`](https://liballeg.org/a5docs/trunk/display.html#al_flip_display) commits the result. We then reset the `redraw` flag until it's time to draw the next frame.
 
-Also worth mentioning is [`al_map_rgb()`](https://liballeg.org/a5docs/trunk/graphics.html#al_map_rgb). The three values passed to it are (trivially) `red, green, blue` on a scale of 0 to 255.
+Also worth mentioning is [`al_map_rgb()`](https://liballeg.org/a5docs/trunk/graphics.html#al_map_rgb) - this is used to pick colors. The three values passed to it are (trivially) `red, green, blue` on a scale of 0 to 255.
 
 Try changing:
 
