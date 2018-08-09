@@ -12,19 +12,13 @@ Allegro is a cross-platform game programming library written in C.
 
 * **[[Allegro Vivace]]** - the Allegro library tutorial
 * [[Learn C and C++|Learning C]]
-* [[Collision detection]]
-* [[Using premultiplied alpha]]
-* [[Resolution independence]]
-* [[Creating macOS bundles]]
-* [[Porting Allegro 4 to 5]]
-* ...
+* [[See more...|Tutorials]]
 
 ## Documentation
 
 * **[Reference manual](https://liballeg.org/a5docs/trunk/)**
 * [[Installation in-depth]]
-* [[Portability]]
-* ...
+* [[See more...|Documentation]]
 
 ## Getting help
 
@@ -32,6 +26,7 @@ Allegro is a cross-platform game programming library written in C.
 * [Allegro on StackOverflow](https://stackoverflow.com/questions/tagged/allegro+or+allegro5) (Q&A)
 * [Search](https://www.allegro.cc/forums/search/) the [Allegro.cc forums](https://www.allegro.cc/forums/)
 * [[IRC channels]]
+* [[See more...|Getting help]]
 
 ## Developing Allegro
 
@@ -44,3 +39,4 @@ We welcome contributions to Allegro from anyone.
 * [Official list of contributors](https://github.com/liballeg/allegro5/blob/master/CONTRIBUTORS.txt)
 * [Most active contributors](https://github.com/liballeg/allegro5/graphs/contributors)
 * [[Wiki maintenance]]
+* [[See more...|Developing Allegro]]
