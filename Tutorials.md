@@ -12,6 +12,11 @@
 
 * [[Collision detection]]
 
+## Structure
+
+* [[Using PhysicsFS]]
+* [[Using include guards properly]]
+
 ## Deployment
 
 * [[Creating macOS bundles]]
