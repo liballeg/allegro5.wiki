@@ -111,6 +111,7 @@ Grab the code below once you're finished messing about; this will make sure we'r
 
 <details>
 <summary>View source</summary>
+
 ```c
 #include <stdio.h>
 #include <allegro5/allegro5.h>
@@ -222,6 +223,7 @@ int main()
     return 0;
 }
 ```
+
 </details>
 
 ### Drawing shapes
