@@ -36,10 +36,20 @@ The reason being: we need to use the image addon. You'll need to get used to app
 Add `allegro5/allegro_image.h` as an include; you should now have three:
 
 ```c
-#include <allegro5/allegro_image.h>
+#include <allegro5/allegro5.h>
+#include <allegro5/allegro_font.h>
 #include <allegro5/allegro_image.h>
 ```
 
+Additionally, you'll need to keep a slightly-altered "compile and run" command to hand, as you'll need to instruct it to [link](https://en.wikipedia.org/wiki/Linker_(computing)) the image addon.
 
+If you're not using Visual Studio, this will most likely do the trick:
+
+```bash
+gcc hello.c -o hello $(pkg-config allegro-5 allegro_font-5 allegro_image-5 --libs --cflags)
+./hello
+```
+
+Otherwise, see [[Visual Studio project setup]].
 
 > TODO
