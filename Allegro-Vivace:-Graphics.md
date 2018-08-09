@@ -8,6 +8,38 @@ In other words, we're going to attempt to make it look good. Meet Mysha:
 
 ![Mysha](https://dougthompson.co.uk/img/mysha.png)
 
-If you've had a look through Allegro's [example programs](https://github.com/liballeg/allegro5/tree/master/examples), you may already be familiar. Our program is soon to feature this rodent, so download the above image to the same directory as your `hello.c` file.
+If you've had a look through Allegro's [example programs](https://github.com/liballeg/allegro5/tree/master/examples), you may already be familiar.
+
+Our program is soon to feature this rodent, so download the above image to the same directory as your `hello.c` file. Make sure it's saved as `mysha.png`.
+
+### Loading and displaying images
+
+[Load the image](https://liballeg.org/a5docs/trunk/graphics.html#al_load_bitmap) as part of your program's initialization by adding the following code before the main `while` loop starts:
+
+```c
+ALLEGRO_BITMAP* mysha = al_load_bitmap("mysha.png");
+if(!mysha)
+{
+    printf("couldn't load mysha\n");
+    return 1;
+}
+```
+
+Then compile and run your program. However, you should prepare yourself for disappointment; the program's window will immediately disappear and you'll note the `printf()` doing its job in your terminal window:
+
+```
+couldn't load mysha
+```
+
+The reason being: we need to use the image addon. You'll need to get used to applying addons as needed, and what better reason to learn than for a fluffy albino scavenger?
+
+Add `allegro5/allegro_image.h` as an include; you should now have three:
+
+```c
+#include <allegro5/allegro_image.h>
+#include <allegro5/allegro_image.h>
+```
+
+
 
 > TODO
