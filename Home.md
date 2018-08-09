@@ -17,8 +17,8 @@ Allegro is a cross-platform game programming library written in C.
 ## Documentation
 
 * **[Reference manual](https://liballeg.org/a5docs/trunk/)**
+* <abbr title="Includes useful references to forum posts, but is often out-of-date.">[Allegro.cc reference manual](https://www.allegro.cc/manual/5/)</abbr>
 * [[Installation in-depth]]
-* *[[View all...|Documentation]]*
 
 ## Getting help
 
