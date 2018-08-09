@@ -33,6 +33,8 @@ couldn't load mysha
 
 The reason being: we need to use the image addon. You'll need to get used to applying addons as needed, and what better reason to learn than for a fluffy albino scavenger?
 
+#### Applying an addon
+
 Add `allegro5/allegro_image.h` as an include; you should now have three:
 
 ```c
@@ -51,5 +53,22 @@ gcc hello.c -o hello $(pkg-config allegro-5 allegro_font-5 allegro_image-5 --lib
 ```
 
 Otherwise, see [[Visual Studio project setup]].
+
+#### Displaying the image
+
+Now compile and run the program. There's Mysha!
+
+![Mysha isn't here.](https://dougthompson.co.uk/img/helloworld-big.png)
+
+Psyche - you've only loaded her. You must now render her! Update your render code by adding a call to [`al_draw_bitmap()`](https://liballeg.org/a5docs/trunk/graphics.html#al_draw_bitmap) above [`al_flip_display()`](https://liballeg.org/a5docs/trunk/display.html#al_flip_display):
+
+```c
+al_clear_to_color(al_map_rgb(0, 0, 0));
+al_draw_text(font, al_map_rgb(255, 255, 255), 0, 0, 0, "Hello world!");
+
+al_draw_bitmap(mysha, 100, 100, 0);
+
+al_flip_display();
+```
 
 > TODO
