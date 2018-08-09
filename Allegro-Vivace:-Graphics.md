@@ -220,7 +220,7 @@ Allegro has an addon for these - so again, you'll need to include it. Append thi
 #include <allegro5/allegro_primitives.h>
 ```
 
-Then you'll need to link it. Visual Studio users should do as they did for `image`, but with `primitives` instead. Most other users can use the below to compile and run their program from this point on:
+Then you'll need to link it. Visual Studio users should do as they did for `image`, but with `primitives` instead. Most other users can use the below commands to compile and run their program from this point on:
 
 ```bash
 gcc hello.c -o hello $(pkg-config allegro-5 allegro_font-5 allegro_image-5 allegro_primitives-5 --libs --cflags)
