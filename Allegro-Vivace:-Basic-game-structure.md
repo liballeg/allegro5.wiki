@@ -67,9 +67,9 @@ There's already quite a lot going on here, so let's explain it. Copy the above c
 #include <allegro5/allegro_font.h>
 ```
 
-Allegro consists of a [core library and several add-ons](https://liballeg.org/a5docs/trunk/getting_started.html#structure-of-the-library-and-its-addons). Most games written with Allegro make use of several of the add-ons.
+Allegro consists of a [core library with various addons](https://liballeg.org/a5docs/trunk/getting_started.html#structure-of-the-library-and-its-addons). Most games written with Allegro make use of several of the addons.
 
-Allegro's core doesn't include the facility to render text, so for our "hello world" program, we include the [font add-on](https://liballeg.org/a5docs/trunk/font.html).
+Allegro's core doesn't include the facility to render text, so for our "hello world" program, we include the [font addon](https://liballeg.org/a5docs/trunk/font.html).
 
 ### Initialization
 
