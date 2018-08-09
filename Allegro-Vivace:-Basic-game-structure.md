@@ -218,6 +218,7 @@ So, let's spruce it up:
 <summary>View source</summary>
 
 ```c
+#include <stdio.h>
 #include <allegro5/allegro5.h>
 #include <allegro5/allegro_font.h>
 
@@ -312,7 +313,7 @@ int main()
 </details>
 <br>
 
-We're already up to a beefy 90 lines of code! The eagle-eyed among you may have noticed that we've also increased the resolution to 640x480, introduced a niftier `switch` statement to deal with events, and added a `done` variable.
+We're already up to a beefy 91 lines of code! The eagle-eyed among you may have noticed that we've also increased the resolution to 640x480, introduced a niftier `switch` statement to deal with events, and added a `done` variable.
 
 *Bonus points: why do we now need that variable?*
 
