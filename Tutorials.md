@@ -7,6 +7,7 @@
 
 * [[Resolution independence]]
 * [[Using pre-multiplied alpha]]
+* [[Loading GIFs with algif]]
 
 ## Game logic
 
