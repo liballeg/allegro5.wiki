@@ -6,7 +6,7 @@ It's time to make our program output something that doesn't make you want to scr
 
 In other words, we're going put something more interesting on the screen. Meet Mysha:
 
-![Mysha](https://dougthompson.co.uk/img/mysha.png)
+![Mysha](https://dougthompson.co.uk/img/a5wiki/mysha.png)
 
 If you've had a look through Allegro's [example programs](https://github.com/liballeg/allegro5/tree/master/examples), you may already be familiar.
 
@@ -83,7 +83,7 @@ Otherwise, see [[Visual Studio project setup]].
 
 Now compile and run the program. There's Mysha!
 
-![Mysha isn't here.](https://dougthompson.co.uk/img/helloworld-big.png)
+![Mysha isn't here.](https://dougthompson.co.uk/img/a5wiki/helloworld-big.png)
 
 Psyche - you've only loaded her. You must now render her! Update your render code by adding a call to [`al_draw_bitmap()`](https://liballeg.org/a5docs/trunk/graphics.html#al_draw_bitmap) above [`al_flip_display()`](https://liballeg.org/a5docs/trunk/display.html#al_flip_display):
 
@@ -98,7 +98,7 @@ al_flip_display();
 
 Then compile and run again. Mysha should grace you with her presence.
 
-![Blessed be the mouse.](https://dougthompson.co.uk/img/helloworld-mysha.png)
+![Blessed be the mouse.](https://dougthompson.co.uk/img/a5wiki/helloworld-mysha.png)
 
 Try:
 
