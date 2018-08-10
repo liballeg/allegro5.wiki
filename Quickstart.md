@@ -49,11 +49,14 @@ brew install allegro
 
 #### Visual Studio 2015+
 
-Install using [NuGet](https://www.nuget.org/) in PowerShell:
+Install per-project using [NuGet](https://www.nuget.org/) in PowerShell:
 
 ```ps1
+cd MyProjectDir\
 Install-Package Allegro
 ```
+
+You can alternatively [[install using the GUI|Allegro in Visual Studio]].
 
 #### MinGW
 
