@@ -55,6 +55,8 @@ Install using [NuGet](https://www.nuget.org/) in PowerShell:
 Install-Package Allegro
 ```
 
+You'll then need to [[configure the package|Allegro in Visual Studio]].
+
 #### MinGW
 
 * Download [Allegro 5.2.4 for MinGW](https://github.com/liballeg/allegro5/releases/download/5.2.4.0/allegro-x86_64-w64-mingw32-gcc-7.2.0-posix-seh-dynamic-5.2.4.1.zip).
