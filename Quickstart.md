@@ -55,8 +55,6 @@ Install using [NuGet](https://www.nuget.org/) in PowerShell:
 Install-Package Allegro
 ```
 
-You'll then need to [[configure the package|Allegro in Visual Studio]].
-
 #### MinGW
 
 * Download [Allegro 5.2.4 for MinGW](https://github.com/liballeg/allegro5/releases/download/5.2.4.0/allegro-x86_64-w64-mingw32-gcc-7.2.0-posix-seh-dynamic-5.2.4.1.zip).
@@ -171,7 +169,7 @@ gcc hello.c -o hello $(pkg-config allegro-5 allegro_font-5 --libs --cflags)
 
 #### Windows (Visual Studio)
 
-TODO: [Adapt from this.](https://wiki.allegro.cc/index.php?title=Windows,_Visual_Studio_2015_and_Nuget_Allegro_5)
+[[Configure your project for Allegro|Allegro in Visual Studio]] and then simply compile and run as normal.
 
 ## What next?
 
