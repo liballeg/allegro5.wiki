@@ -58,12 +58,11 @@ Install-Package Allegro
 #### MinGW
 
 * Download [Allegro 5.2.4 for MinGW](https://github.com/liballeg/allegro5/releases/download/5.2.4.0/allegro-x86_64-w64-mingw32-gcc-7.2.0-posix-seh-dynamic-5.2.4.1.zip).
+  * Note that Allegro 5.2.4 is the latest release at the time of writing; make sure you check the [releases page](https://github.com/liballeg/allegro5/releases).
 * Extract the relevant directories into your MinGW install's include & library paths:
   * Find out where you installed MinGW (`C:\MinGW` is the default).
   * The .zip contains three directories under `allegro\`: `bin\ include\ lib\`.
   * Extract the files from each to eg. `C:\MinGW\bin`, `C:\MinGW\include`, `C:\MinGW\lib` respectively.
-
-Note that Allegro 5.2.4 is the latest release at the time of writing
 
 </details>
 
