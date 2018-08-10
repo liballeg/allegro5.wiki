@@ -4,11 +4,11 @@ This page documents how to install and manage Allegro in Visual Studio 2015+.
 
 Using [NuGet](https://www.nuget.org/) is recommended.
 
-### Using NuGet within Visual Studio
+### NuGet in Visual Studio
 
+> TODO
 
-
-### Using PowerShell
+### NuGet in PowerShell
 
 Go to your project's directory and use `Install-Package`:
 
@@ -18,6 +18,8 @@ Install-Package Allegro
 ```
 
 ## Configuration
+
+> TODO images
 
 Allegro package comes with a few options that you can and should configure.
 
