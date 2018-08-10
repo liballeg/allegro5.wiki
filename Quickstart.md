@@ -57,11 +57,11 @@ Install-Package Allegro
 
 #### MinGW
 
-* Download one of the dynamically-linked MinGW releases from the [GitHub release list](https://github.com/liballeg/allegro5/releases).
+* Download [Allegro 5.2.4 for MinGW](https://github.com/liballeg/allegro5/releases/download/5.2.4.0/allegro-x86_64-w64-mingw32-gcc-7.2.0-posix-seh-dynamic-5.2.4.1.zip).
 * Extract the relevant directories into your MinGW install's include & library paths.
-  * In other words, the directories in the .zip release should match those in `C:\MinGW`, presuming you installed MinGW there.
+  * In other words, presuming you installed MinGW in `C:\MinGW`: for each directory `DIR` in the .zip, extract its files to `C:\MinGW\DIR`.
 
-**Note:** MinGW is one of the few binary distributions of Allegro offered with static linking. We'll be compiling a program below that assumes you're using the dynamically-linked libraries, however.
+Note that Allegro 5.2.4 is the latest release at the time of writing
 
 </details>
 
