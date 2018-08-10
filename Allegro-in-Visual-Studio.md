@@ -1,4 +1,4 @@
-This page documents how to install and manage Allegro in Visual Studio 2015+.
+This page explains how to install and manage Allegro in Visual Studio 2015+.
 
 ## Installation
 
