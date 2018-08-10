@@ -56,7 +56,7 @@ cd MyProjectDir\
 Install-Package Allegro
 ```
 
-You can alternatively [[install using the GUI|Allegro in Visual Studio]].
+Or, just [[install from within Visual Studio|Allegro in Visual Studio#using-nuget-within-visual-studio]].
 
 #### MinGW
 
