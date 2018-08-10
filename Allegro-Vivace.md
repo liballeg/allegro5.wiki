@@ -1,4 +1,4 @@
-> **Incomplete:** Vivace never got completed on the old wiki; I'm currently in the process of correcting this. -dthompson
+> **Incomplete:** We're now up to halfway through 'Graphics'. -dthompson
 
 ### Contents
 
