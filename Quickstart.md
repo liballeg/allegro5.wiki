@@ -172,7 +172,7 @@ gcc hello.c -o hello $(pkg-config allegro-5 allegro_font-5 --libs --cflags)
 
 #### Windows (Visual Studio)
 
-[[Configure your project for Allegro|Allegro in Visual Studio]] and then simply compile and run as normal.
+[[Configure your project for Allegro|Allegro in Visual Studio#configuration]] and then simply compile and run as normal.
 
 ## What next?
 
