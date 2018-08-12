@@ -1,4 +1,6 @@
-If you're going to use Allegro, you'll need a grasp of the [C](https://en.wikipedia.org/wiki/C_(programming_language)) and/or [C++](https://en.wikipedia.org/wiki/C%2B%2B) programming languages. You can use it in higher-level languages with the [bindings](https://liballeg.org/bindings.html), but knowledge of Allegro as a C/C++ library is often necessary to use them well.
+If you're going to use Allegro, you'll need a grasp of the [C](https://en.wikipedia.org/wiki/C_(programming_language)) and/or [C++](https://en.wikipedia.org/wiki/C%2B%2B) programming languages.
+
+You can use it in higher-level languages with the [bindings](https://liballeg.org/bindings.html), but knowledge of Allegro as a C library is often necessary to use them well.
 
 Teaching C/C++ is beyond the scope of this wiki; most of the concepts we discuss here will assume you understand at least one of them. However, there are various tutorials elsewhere to help you get started quickly.
 
