@@ -1,5 +1,3 @@
-> Note to editors: '+' characters evaluate to spaces in wiki titles. Brilliant. -dthompson
-
 If you're going to use Allegro, you'll need a grasp of the [C](https://en.wikipedia.org/wiki/C_(programming_language)) and/or [C++](https://en.wikipedia.org/wiki/C%2B%2B) programming languages.
 
 Teaching C/C++ is beyond the scope of this wiki; most of the concepts we discuss here will assume you understand at least one of them. However, there are various tutorials elsewhere to help you get started quickly.
@@ -18,3 +16,7 @@ Given the amount of power that Allegro's philosophy demands, it'd therefore be s
 C++ is (for the most part) a superset of C - that is, it's C with additional functionality. You can therefore use Allegro with either language.
 
 In summary, this means that when you use Allegro, you have a *ton* of control over how your game runs. This is, of course, a double-edged sword: with great power comes great responsibility.
+
+---
+
+> The title of this page should be *Learning C and C++*, but GitHub wikis discard '+' characters from page titles.
