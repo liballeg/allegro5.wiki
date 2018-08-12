@@ -227,9 +227,50 @@ gcc hello.c -o hello $(pkg-config allegro-5 allegro_font-5 allegro_image-5 alleg
 ./hello
 ```
 
-We're going to add various primitives to the screen such that it begins to look like early 90s coverart.
+#### Lurid colors
 
-> TODO
+We're going to add various primitives to the screen such that it begins to look like early 90s cover art.
+
+Add these lines just above [`al_flip_display()`](https://liballeg.org/a5docs/trunk/display.html#al_flip_display):
+
+```c
+al_draw_line(400, 410, 420, 470, al_map_rgb_f(1, 0, 0), 1);
+al_draw_filled_triangle(30, 400, 80, 450, 30, 500, al_map_rgb_f(0, 1, 0));
+al_draw_rectangle(100, 420, 160, 460, al_map_rgb_f(0, 0, 1));
+al_draw_filled_circle(500, 500, 15, al_map_rgb_f(1, 0, 1));
+```
+
+Have a look at [the documentation](https://liballeg.org/a5docs/trunk/primitives.html#al_draw_line) for the above - there are yet more functions to use.
+
+> TODO screenshot, discussion
+
+#### More control
+
+If you want to do much beyond the capabilities of the above routines - such as drawing gradients - you'll need to use the [low-level drawing routines](https://liballeg.org/a5docs/trunk/primitives.html#low-level-drawing-routines).
+
+[`al_draw_prim()`](https://liballeg.org/a5docs/trunk/primitives.html#al_draw_prim) allows you to do just that:
+
+```c
+ALLEGRO_VERTEX v[] = {
+    { .x = 400, .y = 200, .z = 0, .color = al_map_rgb_f(1, 0, 0) },
+    { .x = 500, .y = 200, .z = 0, .color = al_map_rgb_f(0, 1, 0) },
+    { .x = 500, .y = 300, .z = 0, .color = al_map_rgb_f(0, 0, 1) },
+    { .x = 400, .y = 300, .z = 0, .color = al_map_rgb_f(1, 1, 0) },
+};
+
+al_draw_prim(v, NULL, NULL, 0, 4, ALLEGRO_PRIM_TRIANGLE_STRIP);
+```
+
+As you can see, this is a little more complex. It'll probably look familiar to those who've worked with 3D before - but if not, here's a briefing on what's going on:
+
+* We draw a [triangle strip](https://liballeg.org/a5docs/trunk/primitives.html#allegro_prim_type) to make up a square.
+* You might have noticed we've specified the vertices in a clockwise order; this because of [back-face culling](https://en.wikipedia.org/wiki/Back-face_culling).
+
+Here's what you should expect to see as a result:
+
+> TODO screenshot
+
+Beautiful. Phone the gallery, they'll buy it.
 
 ### Animation
 
