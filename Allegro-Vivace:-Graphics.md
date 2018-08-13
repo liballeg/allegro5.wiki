@@ -247,7 +247,9 @@ al_draw_line(500, 220, 570, 200, al_map_rgb_f(1, 1, 0), 1);
 
 Then compile and run:
 
-> TODO screenshot, discussion, "try this"
+![Gotta go fast](https://dougthompson.co.uk/img/helloworld-prims.png)
+
+> TODO discussion, "try this"
 
 Have a look at [the documentation](https://liballeg.org/a5docs/trunk/primitives.html#al_draw_line) for the primitives we've use above; there are yet more functions to use.
 
