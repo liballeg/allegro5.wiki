@@ -238,13 +238,16 @@ must_init(al_init_primitives_addon(), "primitives");
 Add these lines just above [`al_flip_display()`](https://liballeg.org/a5docs/trunk/display.html#al_flip_display):
 
 ```c
-al_draw_line(400, 410, 420, 470, al_map_rgb_f(1, 0, 0), 1);
-al_draw_filled_triangle(30, 400, 80, 450, 30, 500, al_map_rgb_f(0, 1, 0));
-al_draw_rectangle(100, 420, 160, 460, al_map_rgb_f(0, 0, 1), 1);
+al_draw_filled_triangle(35, 350, 85, 375, 35, 400, al_map_rgb_f(0, 1, 0));
+al_draw_rectangle(200, 300, 300, 380, al_map_rgb_f(0, 0, 1), 2);
 al_draw_filled_circle(500, 500, 15, al_map_rgb_f(1, 0, 1));
+al_draw_line(440, 110, 460, 210, al_map_rgb_f(1, 0, 0), 1);
+al_draw_line(500, 220, 570, 200, al_map_rgb_f(1, 1, 0), 1);
 ```
 
 Have a look at [the documentation](https://liballeg.org/a5docs/trunk/primitives.html#al_draw_line) for the above - there are yet more functions to use.
+
+> **Aside:** a common error to make with the primitives functions is forgetting to use the `filled` variants to draw solid shapes. You'll notice that the blue rectangle is just an outline; you'll also have to specify a line thickness in these cases. Here, we've used `2`.
 
 > TODO screenshot, discussion
 
