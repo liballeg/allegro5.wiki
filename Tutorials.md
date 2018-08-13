@@ -8,6 +8,7 @@
 ## Graphics
 
 * [[Resolution independence]]
+* [[Antialiasing and texture smoothing]]
 * [[Using premultiplied alpha]]
 * [[Loading GIFs with algif]]
 
