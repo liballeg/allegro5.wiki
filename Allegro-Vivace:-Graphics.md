@@ -235,7 +235,7 @@ As with the image addon, the primitives addon needs initialization. Before the m
 must_init(al_init_primitives_addon(), "primitives");
 ```
 
-Add these lines just above [`al_flip_display()`](https://liballeg.org/a5docs/trunk/display.html#al_flip_display):
+Then add these lines just above [`al_flip_display()`](https://liballeg.org/a5docs/trunk/display.html#al_flip_display):
 
 ```c
 al_draw_filled_triangle(35, 350, 85, 375, 35, 400, al_map_rgb_f(0, 1, 0));
@@ -245,11 +245,13 @@ al_draw_line(440, 110, 460, 210, al_map_rgb_f(1, 0, 0), 1);
 al_draw_line(500, 220, 570, 200, al_map_rgb_f(1, 1, 0), 1);
 ```
 
-Have a look at [the documentation](https://liballeg.org/a5docs/trunk/primitives.html#al_draw_line) for the above - there are yet more functions to use.
+Then compile and run:
+
+> TODO screenshot, discussion, "try this"
+
+Have a look at [the documentation](https://liballeg.org/a5docs/trunk/primitives.html#al_draw_line) for the primitives we've use above; there are yet more functions to use.
 
 > **Aside:** a common error to make with the primitives functions is forgetting to use the `filled` variants to draw solid shapes. You'll notice that the blue rectangle is just an outline; you'll also have to specify a line thickness in these cases. Here, we've used `2`.
-
-> TODO screenshot, discussion
 
 #### More control
 
