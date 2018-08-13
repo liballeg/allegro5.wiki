@@ -247,7 +247,7 @@ al_draw_line(500, 220, 570, 200, al_map_rgb_f(1, 1, 0), 1);
 
 Then compile and run:
 
-![Gotta go fast](https://dougthompson.co.uk/img/helloworld-prims.png)
+![Gotta go fast](https://dougthompson.co.uk/img/a5wiki/helloworld-prims.png)
 
 > TODO discussion, "try this"
 
