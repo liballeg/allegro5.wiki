@@ -3,7 +3,7 @@ Designing your game to run at any resolution is useful for a couple of reasons:
 * Quite often nowadays, `ALLEGRO_FULLSCREEN` display modes - that is, those that actually alter the resolution of the user's display to accommodate your game - simply aren't possible with Allegro. There are [various](https://github.com/liballeg/allegro5/issues/566) [issues](https://github.com/liballeg/allegro5/issues/596) preventing them.
 * Minimal work is required to scale your graphics up to larger displays, or down to an arbitrarily sized window.
 
-Back in the days of DOS gaming and CRT monitors, resolution changes were much more common and expected given the lack of video memory. Nowadays, users expect your to run your game at native resolution.
+Back in the days of DOS gaming and CRT monitors, resolution changes were much more common and expected given the lack of video memory. Nowadays, users expect to run your game at native resolution.
 
 There are two ways of dealing with this:
 
