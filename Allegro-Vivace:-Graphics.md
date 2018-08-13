@@ -70,14 +70,12 @@ ALLEGRO_BITMAP* mysha = al_load_bitmap("mysha.png");
 
 Additionally, you'll need to keep a slightly-altered "compile and run" command to hand, as you'll need to instruct it to [link](https://en.wikipedia.org/wiki/Linker_(computing)) the image addon.
 
-If you're not using Visual Studio, this will most likely do the trick:
+If you're using Visual Studio, [[there's a GUI option for this|Allegro in Visual Studio#configuration]]. If not, this will most likely do the trick:
 
 ```bash
 gcc hello.c -o hello $(pkg-config allegro-5 allegro_font-5 allegro_image-5 --libs --cflags)
 ./hello
 ```
-
-Otherwise, see [[Visual Studio project setup]].
 
 #### Displaying the image
 
