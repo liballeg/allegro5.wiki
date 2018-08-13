@@ -229,12 +229,18 @@ gcc hello.c -o hello $(pkg-config allegro-5 allegro_font-5 allegro_image-5 alleg
 
 We're going to add various primitives to the screen such that it begins to look like early 90s cover art.
 
+As with the image addon, the primitives addon needs initialization. Before the main loop starts, call [`al_init_primitives_addon()`](https://liballeg.org/a5docs/trunk/primitives.html#al_init_primitives_addon):
+
+```c
+must_init(al_init_primitives_addon(), "primitives");
+```
+
 Add these lines just above [`al_flip_display()`](https://liballeg.org/a5docs/trunk/display.html#al_flip_display):
 
 ```c
 al_draw_line(400, 410, 420, 470, al_map_rgb_f(1, 0, 0), 1);
 al_draw_filled_triangle(30, 400, 80, 450, 30, 500, al_map_rgb_f(0, 1, 0));
-al_draw_rectangle(100, 420, 160, 460, al_map_rgb_f(0, 0, 1));
+al_draw_rectangle(100, 420, 160, 460, al_map_rgb_f(0, 0, 1), 1);
 al_draw_filled_circle(500, 500, 15, al_map_rgb_f(1, 0, 1));
 ```
 
