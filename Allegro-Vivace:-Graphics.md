@@ -249,7 +249,7 @@ Then compile and run:
 
 ![Gotta go fast](https://dougthompson.co.uk/img/a5wiki/helloworld-prims.png)
 
-> TODO discussion, "try this", note on antialiasing
+> TODO - make rect solid, move over mysha; blending; discussion, "try this", note on antialiasing
 
 Have a look at [the documentation](https://liballeg.org/a5docs/trunk/primitives.html#al_draw_line) for the primitives we've use above; there are yet more functions to use.
 
