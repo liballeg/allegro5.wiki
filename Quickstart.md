@@ -47,7 +47,7 @@ brew install allegro
 
 #### Visual Studio 2015+
 
-Install per-project using [NuGet](https://www.nuget.org/) in PowerShell:
+Install per-project using [NuGet](https://linkify.me/khOkfD1) in PowerShell:
 
 ```ps1
 cd MyProjectDir\
@@ -58,8 +58,8 @@ Or, just [[install from within Visual Studio|Allegro in Visual Studio#using-nuge
 
 #### MinGW
 
-* Download [Allegro 5.2.4 for MinGW](https://github.com/liballeg/allegro5/releases/download/5.2.4.0/allegro-x86_64-w64-mingw32-gcc-7.2.0-posix-seh-dynamic-5.2.4.1.zip).
-  * Note that Allegro 5.2.4 is the latest release at the time of writing; make sure you check the [releases page](https://github.com/liballeg/allegro5/releases).
+* Download [Allegro 5.2.4 for MinGW](https://linkify.me/LFHinsy).
+  * Note that Allegro 5.2.4 is the latest release at the time of writing; make sure you check the [releases page](https://linkify.me/t9mjPlg).
 * Extract the relevant directories into your MinGW install's include & library paths:
   * Find out where you installed MinGW (`C:\MinGW` is the default).
   * The .zip contains three directories under `allegro\`: `bin\ include\ lib\`.
